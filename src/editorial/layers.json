@@ -1,0 +1,88 @@
+[
+  {
+    "id": "collab",
+    "title": "Collaboration Layer",
+    "tools": [
+      {
+        "name": "Notion",
+        "logo": "/assets/resources/logos/notion.svg"
+      },
+      {
+        "name": "Slack",
+        "logo": "/assets/resources/logos/slack.svg"
+      },
+      {
+        "name": "GrokBot",
+        "logo": "/assets/resources/logos/grok.svg"
+      },
+      {
+        "name": "Zen Browser",
+        "logo": "/assets/resources/logos/zen.svg"
+      }
+    ]
+  },
+  {
+    "id": "agent",
+    "title": "Agent Layer",
+    "tools": [
+      {
+        "name": "T3 Code",
+        "logo": "/assets/resources/logos/t3-code.svg"
+      },
+      {
+        "name": "Claude Code",
+        "logo": "/assets/resources/logos/claude-code.svg"
+      },
+      {
+        "name": "Google Antigravity",
+        "logo": "/assets/resources/logos/antigravity.svg"
+      },
+      {
+        "name": "Codex",
+        "logo": "/assets/resources/logos/codex.svg"
+      },
+      {
+        "name": "ROG Flow Z13",
+        "logo": "/assets/resources/logos/z13-local.svg"
+      }
+    ]
+  },
+  {
+    "id": "ctx",
+    "title": "Context Layer",
+    "tools": [
+      {
+        "name": "Notion",
+        "logo": "/assets/resources/logos/notion.svg"
+      },
+      {
+        "name": "Numina",
+        "logo": "/assets/resources/logos/numina.svg"
+      },
+      {
+        "name": "Revolut",
+        "logo": "/assets/resources/logos/revolut.svg"
+      },
+      {
+        "name": "Google Drive",
+        "logo": "/assets/resources/logos/drive.svg"
+      },
+      {
+        "name": "GitHub",
+        "logo": "/assets/resources/logos/github.svg"
+      },
+      {
+        "name": "Obsidian",
+        "logo": "/assets/resources/logos/obsidian.svg"
+      },
+      {
+        "name": "Gmail",
+        "logo": "/assets/resources/logos/gmail.svg"
+      },
+      {
+        "name": "Cloudflare",
+        "logo": "/assets/resources/logos/cloudflare.svg"
+      }
+    ]
+  }
+]

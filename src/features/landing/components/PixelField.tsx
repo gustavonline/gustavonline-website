@@ -107,7 +107,7 @@ export function PixelField({
   const [range, setRange] = useState<Range | null>(null);
   // Brand animation runs independently of OS motion settings; keep data-saving and dimming.
   const saveData = useSaveData();
-  const still = saveData || dimmed;
+  const still = saveData || dimmed || matchMedia("(prefers-reduced-motion: reduce)").matches;
   const highlightRef = useRef<MarkBrand | null>(highlight);
 
   useEffect(() => {
@@ -262,7 +262,7 @@ export function PixelField({
     // Local hit regions: a logo opens only within one slot width of its centre (4 cells: about
     // 45px on a 600px desktop field, about 36px on a 320px phone); touch taps get 1.3× that.
     const slotWidth = () => (slots[0]?.size ?? 0) * step;
-    const HOVER_REACH = 1;
+    const HOVER_REACH = Infinity;
     const TAP_REACH = 1.3;
 
     /**
@@ -327,7 +327,7 @@ export function PixelField({
 
     /** Advances state by `frames` (0 snaps to the settled state) and draws. */
     const render = (frames: number) => {
-      const time = memory.time;
+      const time = memory.time; const cycle = [0, OLIVE, 1];
       stir = null;
       if (frames > 0) {
         const decay = Math.pow(0.9, frames);
@@ -369,7 +369,7 @@ export function PixelField({
           const ripple = Math.sin(time * 0.0009 - x * 0.19 + y * 0.42);
           const bob = Math.sin(time * 0.0021 + seeds[index] * 40) * 0.55 + ripple * 0.45;
           const lift = crest * 0.95 + energy[index] * 1.2;
-          let brand = motion === "flow" ? tileBrand[index] : 0;
+          let brand = motion === "flow" ? tileBrand[index] : still ? 0 : cycle[Math.floor(Math.max(0,time - x*24 - seeds[index]*250)/9000)%cycle.length];
           let scale = dataLevel === 0 && hasData ? ZERO_SCALE : 1;
           let minLevel = 0;
           if (motion === "reveal") {
@@ -498,7 +498,7 @@ export function PixelField({
       usableRows = vertical ? Math.floor(rows * 0.84) : rows;
       originX = vertical ? (width - (cols * step - gap)) / 2 : 0;
       originY = (height - (rows * step - gap)) / 2;
-      const count = cols * rows;
+      Object.assign(canvas,{dayGrid:{cols, step, originX, originY, gap}}); const count = cols * rows;
       seeds = createSeeds(count);
       energy = new Float32Array(count);
       tileBrand = new Uint8Array(count).fill(memory.brand);

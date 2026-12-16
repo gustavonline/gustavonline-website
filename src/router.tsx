@@ -10,7 +10,11 @@ import { App } from "./routes/App";
 const staticRoute = new URLSearchParams(window.location.search).get("spa");
 if (staticRoute === "/newsletter") {
   const basePath = window.location.pathname.replace(/\/+$/, "");
-  window.history.replaceState(null, "", `${basePath}${staticRoute}${window.location.hash}`);
+  window.history.replaceState(
+    null,
+    "",
+    `${basePath}${staticRoute}${window.location.hash}`,
+  );
 }
 
 const rootRoute = createRootRoute();
@@ -24,15 +28,31 @@ const indexRoute = createRoute({
 const newsletterRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: "/newsletter",
-  component: lazyRouteComponent(() => import("./routes/NewsletterApp"), "NewsletterApp"),
+  component: lazyRouteComponent(
+    () => import("./routes/NewsletterApp"),
+    "NewsletterApp",
+  ),
 });
 
 const thankYouRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: "/newsletter/thank-you",
-  component: lazyRouteComponent(() => import("./routes/NewsletterApp"), "NewsletterApp"),
+  component: lazyRouteComponent(
+    () => import("./routes/NewsletterApp"),
+    "NewsletterApp",
+  ),
 });
-const routeTree = rootRoute.addChildren([indexRoute, newsletterRoute, thankYouRoute]);
+const issueRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: "/notes/$slug",
+  component: App,
+});
+const routeTree = rootRoute.addChildren([
+  issueRoute,
+  indexRoute,
+  newsletterRoute,
+  thankYouRoute,
+]);
 const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
 const routerBasepath =
   pathname === "/gustavonline" || pathname.startsWith("/gustavonline/")

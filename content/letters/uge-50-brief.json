@@ -1,0 +1,95 @@
+[
+  {
+    "type": "p",
+    "text": "Monday in Denmark."
+  },
+  {
+    "type": "p",
+    "text": "The one thing on my mind today when reflecting over the past week is slow thinking."
+  },
+  {
+    "type": "p",
+    "text": "Working with AI brings a lot of high speed, and honestly, its great. Projects can start in no time and new ideas can actually come to life. But if I do not give myself even a few extra minutes of slow thinking next to it, I catch myself getting real exhausted and not always going in the right direction. I guess it the dark side of AI, you can actually do everything.."
+  },
+  {
+    "type": "image",
+    "file": "50-0.png",
+    "caption": "My notebook on the desk."
+  },
+  {
+    "type": "p",
+    "text": "What helps me is my physical paper notebook. With a pen in my hand there is nothing you can start and just do over again.. you have to think for a moment before messing up the paper with your handwriting or drawings. atleast for me since im using a pen with ink, and my it is not the prettiest."
+  },
+  {
+    "type": "p",
+    "text": "when im writing in my notebook It is just me trying to figure out how things fit together in my head and before things have to go fast."
+  },
+  {
+    "type": "p",
+    "text": "Today, while Loom, one of my Grok Bots, cleaned up my Z13 and set up three T3 Code environments, I sat down and drew how I imagine a data and context layer.Three layers: where we collaborate and decide, where the agents work, and where the context from all the tools comes together."
+  },
+  {
+    "type": "image",
+    "file": "50-1.png",
+    "caption": "My first sketch of the three layers."
+  },
+  {
+    "type": "p",
+    "text": "It is far from a finished recipe, and I am still figuring it out along the way. I also just stumbled upon macro.com on X (twitter) a free and opensource project backed with funding. UI/UX looks great and they actually fit into the data and context methodology for ai, seems like Notion or Obsidian is getting a bit of a race in 2027. the notebook helps me slow down and think first. Should I move everything to macro.com, stay in notion or just wait and see what 2027 brings?",
+    "links": [
+      [
+        "macro.com",
+        "https://macro.com/"
+      ]
+    ]
+  },
+  {
+    "type": "p",
+    "text": "Here is my current data and context architecture, taken from the notebook and put into a slightly nicer format than my own hands can produce: resources.onlinesourdough.com/architecture",
+    "links": [
+      [
+        "resources.onlinesourdough.com/architecture",
+        "https://resources.onlinesourdough.com/architecture/"
+      ]
+    ]
+  },
+  {
+    "type": "h2",
+    "text": "Review past week (7 to 13 Dec)"
+  },
+  {
+    "type": "li",
+    "text": "X followers: 70 to 97 (+27)"
+  },
+  {
+    "type": "li",
+    "text": "X views: 39,297 across 125 posts, quotes and replies"
+  },
+  {
+    "type": "li",
+    "text": "Best post: file over app is beautiful until your second employee joins, 19,069 views and 26 bookmarks. Together with my follow-up reply it carried about 60% of the week's views. So once again, a Notion post did most of the heavy lifting.",
+    "links": [
+      [
+        "file over app is beautiful until your second employee joins",
+        "https://x.com/gustavonline/status/2130995946129596918"
+      ]
+    ]
+  },
+  {
+    "type": "li",
+    "text": "LinkedIn: 799 impressions across 7 posts, 11 reactions and 4 comments. Best post: “Så blev bacheloren afleveret.” with 186 impressions (12 Dec). 149 followers, +13% vs the previous 7 days."
+  },
+  {
+    "type": "li",
+    "text": "Newsletter: 4 subscribers in total, 0 new this week. Last 90 days: 80% open rate, 20% click rate."
+  },
+  {
+    "type": "image",
+    "file": "50-2.png",
+    "caption": "Week 50 in numbers."
+  },
+  {
+    "type": "p",
+    "text": "/Gustav"
+  }
+]

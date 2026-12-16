@@ -3,7 +3,7 @@ import { defineConfig, devices } from "@playwright/test";
 export default defineConfig({
   testDir: "./e2e",
   outputDir: "output/playwright/results",
-  use: { baseURL: "https://gustavonline.com", screenshot: "only-on-failure" },
+  use: { launchOptions: { executablePath: process.env.CHROME_PATH }, baseURL: "https://gustavonline.com", screenshot: "only-on-failure" },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
     { name: "phone", use: { ...devices["iPhone 13"], defaultBrowserType: "chromium" } },

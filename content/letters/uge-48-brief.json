@@ -1,0 +1,125 @@
+[
+  {
+    "type": "p",
+    "text": "Tuesday in Denmark. A day late on the Monday newsletter this week, and honestly that fits how my last week went and probably how this one will as well..!"
+  },
+  {
+    "type": "p",
+    "text": "I turned 27 on Sunday. Between celebrating, family time and preparing for my philosophy of science exam this Friday, and getting closer to my bachelor deadline, the week was less about pushing volume and more about getting the foundation underneath my work done. A system as my backbone."
+  },
+  {
+    "type": "h2",
+    "text": "What I built"
+  },
+  {
+    "type": "p",
+    "text": "Most of my technical hours went into moving my AI setup from scattered chats in Codex into one system I own. I chose Rakazo after testing Grokbot and other alternatives. Grokbot was really expensive on usage. Rakazo runs on my own ASUS ROG Flow Z13, connected to Notion as the shared context layer. Lumi (main agent) handles all intake and content, Developer handles code and PRs and coordinates work in my agentic systems setup inside T3 Code. Research does lookups, and a nightly dreaming routine checks Notion so my context stays healthy."
+  },
+  {
+    "type": "p",
+    "text": "Besides that I have a budget agent for business and personal use and also a groceries one, but more on them some other day."
+  },
+  {
+    "type": "p",
+    "text": "The hardest lesson this week was not getting agents to do work. It was keeping the system simple enough that saying yes takes less time than doing the work myself. When a review turns into a second job, the setup is too complicated."
+  },
+  {
+    "type": "p",
+    "text": "I also picked up a DJI camera on Black Friday. The plan is to start a weekly YouTube video besides my newsletter, plus short vertical videos on X and LinkedIn, once this exam week is behind me."
+  },
+  {
+    "type": "h2",
+    "text": "The numbers (week 48)"
+  },
+  {
+    "type": "p",
+    "text": "I requested X for the handle @gustavonline and I got it! Here is what was actually measured."
+  },
+  {
+    "type": "p",
+    "text": "X Professional (7-day window from 24 to 30 November, @gustavonline):"
+  },
+  {
+    "type": "li",
+    "text": "11.8K impressions (down 46%)"
+  },
+  {
+    "type": "li",
+    "text": "1.2% engagement rate"
+  },
+  {
+    "type": "li",
+    "text": "147 engagements"
+  },
+  {
+    "type": "li",
+    "text": "33 replies (up 32%)"
+  },
+  {
+    "type": "li",
+    "text": "61 likes, 6 bookmarks, 3 reposts"
+  },
+  {
+    "type": "li",
+    "text": "41 profile visits"
+  },
+  {
+    "type": "li",
+    "text": "63 followers (up from 44 on 23 November)"
+  },
+  {
+    "type": "p",
+    "text": "LinkedIn (four published posts logged in week 48):"
+  },
+  {
+    "type": "li",
+    "text": "279 views, 6 reactions, 5 comments, 0 reposts"
+  },
+  {
+    "type": "p",
+    "text": "Newsletter (week 47 letter sent 23 November):"
+  },
+  {
+    "type": "li",
+    "text": "2 recipients, 2 opens (100% open rate), 0 clicks"
+  },
+  {
+    "type": "li",
+    "text": "3 confirmed subscribers by the end of week 48"
+  },
+  {
+    "type": "p",
+    "text": "The clear contrast with week 47 is bookmarks. Last week one practical Notion post carried almost all the saves. This week replies went up 32% while bookmarks dropped 88%. Conversations grew, but I shipped less material people wanted to save for later."
+  },
+  {
+    "type": "h2",
+    "text": "What comes next"
+  },
+  {
+    "type": "p",
+    "text": "This week is exam prep first. Content keeps running at a steady pace from drafts already in Notion, and from next week I will try to start YouTube."
+  },
+  {
+    "type": "p",
+    "text": "I don't have much else to write about. This is just how life is I guess. Sometimes a lot of stuff happens throughout the week, other times you just have to rely on your habits and system."
+  },
+  {
+    "type": "image",
+    "file": "48-1.jpg",
+    "caption": "Reading Atomic Habits."
+  },
+  {
+    "type": "p",
+    "text": "If you are building your own Notion and agent setup and hit a snag, hit reply and tell me what broke. I read every email. You can also see the guides I am building at resources.onlinesourdough.com.",
+    "links": [
+      [
+        "resources.onlinesourdough.com",
+        "https://resources.onlinesourdough.com/"
+      ]
+    ]
+  },
+  {
+    "type": "p",
+    "text": "/Gustav, Denmark"
+  }
+]

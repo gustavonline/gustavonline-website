@@ -26,7 +26,7 @@ type MarkSpec = {
 };
 
 export const marks: Record<OrgBrand, MarkSpec> = {
-  onlinesourdough: { src: "/assets/brand-marks/onlinesourdough.svg", panel: "#e8d9c3", view: [10, 7] },
+  onlinesourdough: { src: "/assets/onlinesourdough-mark-large-pixel-v3.svg", panel: "#e8d9c3", view: [10, 7] },
   arcitai: { src: "/assets/brand-marks/arcitai.svg", panel: "#4265a0", view: [60, 60] },
 };
 
@@ -114,7 +114,7 @@ const sprites = new Map<string, HTMLCanvasElement>();
  * dissolve into and re-form from the tiles. `brand` indexes `brandOrder`.
  */
 export function markSprite(brand: number, size: number, ratio: number) {
-  const pixels = Math.max(1, Math.round(size * ratio));
+  const pixels = Math.max(1, Math.round(size * ratio)) * (brand === 1 ? 4 : 1);
   const key = `${brand}:${pixels}`;
   const cached = sprites.get(key);
   if (cached) return cached;

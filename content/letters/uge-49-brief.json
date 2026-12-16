@@ -1,0 +1,429 @@
+[
+  {
+    "type": "p",
+    "text": "Monday in Denmark, and this is a bare minimum week for me."
+  },
+  {
+    "type": "p",
+    "text": "My bachelor thesis on agentic systems is due on Friday the 11th of December, so that takes most of my focus right now and throughout my week."
+  },
+  {
+    "type": "p",
+    "text": "Even so, last week left me with a few things worth writing about: a result that surprised me, a way of working with AI that has stuck, and a very exciting upcoming release."
+  },
+  {
+    "type": "h2",
+    "text": "Passing without overdoing it"
+  },
+  {
+    "type": "p",
+    "text": "Last Friday the 4th of December was my re-exam in philosophy of science and project method."
+  },
+  {
+    "type": "p",
+    "text": "I passed with a way higher grade than I expected (10/ b grade)."
+  },
+  {
+    "type": "p",
+    "text": "I want to be open about the fact that it was a re-exam, because the first time around I completely overdid it and didn't pass."
+  },
+  {
+    "type": "p",
+    "text": "This time I kept it as stripped back as I could. I went with the PowerPoint as the expected format, and dropped the overdoing. The actual work was the printed case on paper, with the crossings."
+  },
+  {
+    "type": "p",
+    "text": "That was the whole method, nothing fancy around it. Watching Matt D'Avella's video, Do the bare minimum, helped me keep it there.",
+    "links": [
+      [
+        "Do the bare minimum",
+        "https://www.youtube.com/watch?v=B67GXKN-ivA&t=434s"
+      ]
+    ]
+  },
+  {
+    "type": "image",
+    "file": "49-0.png",
+    "caption": "The printed exam case I actually worked with, with the crossings."
+  },
+  {
+    "type": "p",
+    "text": "What stayed with me after Friday is that 80% really was enough."
+  },
+  {
+    "type": "p",
+    "text": "Choosing the expected format and dropping the overdoing did not hurt the result. It just got me out of my own way of overdoing it."
+  },
+  {
+    "type": "p",
+    "text": "80% done is done. Friday proved it to me, and I want to carry that into the content I am about to start making for my business."
+  },
+  {
+    "type": "p",
+    "text": "I can already feel the same urge to overdo it there."
+  },
+  {
+    "type": "p",
+    "text": "It still feels slightly uncomfortable to stop early, so I am mostly trying to catch myself before I add another layer."
+  },
+  {
+    "type": "p",
+    "text": "Where are you still adding extras nobody asked for?"
+  },
+  {
+    "type": "h2",
+    "text": "Agents moving next to your docs in Notion"
+  },
+  {
+    "type": "p",
+    "text": "Over the weekend, a post from Matt Bond at Notion caught my eye.",
+    "links": [
+      [
+        "Matt Bond",
+        "https://x.com/MattBond21/status/2129079030511210812"
+      ]
+    ]
+  },
+  {
+    "type": "p",
+    "text": "He had shipped 24 PRs in prod for a very early alpha: bringing Claude or Grok Bot straight into Notion."
+  },
+  {
+    "type": "p",
+    "text": "On 6 December, Notion co-founder Akshay Kothari quote-posted it as a \"sneak peek into the future of notion (or work, in general!)\"."
+  },
+  {
+    "type": "p",
+    "text": "I quote-posted both, because I am genuinely excited about what this could mean for running an online business in Notion. Since that is what I have been doing for the last couple of years. Notion as my online business home."
+  },
+  {
+    "type": "image",
+    "file": "49-1.png",
+    "caption": "My quote post of Matt Bond's post (5 December). Screenshot of X, post by @MattBond21."
+  },
+  {
+    "type": "p",
+    "text": "It is still a very early alpha, and I have not tried it yet. To me, it reads like something that will ship at some point."
+  },
+  {
+    "type": "p",
+    "text": "The first screenshot shows an agent picker in Notion AI, with Claude and Grok Bot sitting next to Notion's own agents."
+  },
+  {
+    "type": "image",
+    "file": "49-2.png",
+    "caption": "The agent picker in Notion AI. Screenshot from @MattBond21."
+  },
+  {
+    "type": "p",
+    "text": "The second shows an agent called Business Bot in the sidebar, next to Notion AI and Claude."
+  },
+  {
+    "type": "p",
+    "text": "Its side panel says it comes from Lumon's Grok account and is managed in Grok, so Notion never sees those sign-ins."
+  },
+  {
+    "type": "p",
+    "text": "Chats sync both ways with the Grok app. The agent only reaches the pages you work on with it and asks before it changes anything."
+  },
+  {
+    "type": "image",
+    "file": "49-3.png",
+    "caption": "An agent chat inside Notion, with the agent managed in a Grok account. Screenshot from @MattBond21."
+  },
+  {
+    "type": "p",
+    "text": "Notion already started down this road on 19 October with bring your own AI, letting a ChatGPT plan work in Notion with bring-your-own-key in private alpha for Enterprise.",
+    "links": [
+      [
+        "bring your own AI",
+        "https://www.notion.com/blog/notion-ai-more-for-less"
+      ]
+    ]
+  },
+  {
+    "type": "p",
+    "text": "Claude agents in Notion are also in beta on Business and Enterprise, running through Notion credits.",
+    "links": [
+      [
+        "Claude agents in Notion",
+        "https://www.notion.com/help/use-claude-agents-in-notion"
+      ]
+    ]
+  },
+  {
+    "type": "p",
+    "text": "What makes this alpha feel different is that the Grok Bot agent appears to be managed in your own account, not through Notion credits."
+  },
+  {
+    "type": "p",
+    "text": "For how I work, this points toward an AI multiplayer workplace where your docs, projects and company context stay in one place, and you bring your own agents and models."
+  },
+  {
+    "type": "p",
+    "text": "You do not have to accept one bundled model just to get good workspace software."
+  },
+  {
+    "type": "p",
+    "text": "I have worked this way for a long time now. I even have a window management preset, where my choice of AI setup gets placed at the right or left side of my screen and Notion in the middle. Right now it is Grok Bot."
+  },
+  {
+    "type": "h2",
+    "text": "Working with an AI council"
+  },
+  {
+    "type": "p",
+    "text": "Having a real choice of models matters to me because of how I actually work with AI now."
+  },
+  {
+    "type": "p",
+    "text": "Inside my open plugin, onlinesourdough/OSM-plugin, built around the onlinesourdough method, I have a skill called council. It has become a recurring way I work with AI in my business.",
+    "links": [
+      [
+        "onlinesourdough/OSM-plugin",
+        "https://github.com/onlinesourdough/OSM-plugin"
+      ]
+    ]
+  },
+  {
+    "type": "p",
+    "text": "The idea behind it: you ask another agent or model for a second opinion, an independent review or bounded help, while the lead stays responsible."
+  },
+  {
+    "type": "p",
+    "text": "In practice, I fan out widely across model families: Google, OpenAI, Anthropic and Grok. Then I narrow down step by step and pick what is good myself."
+  },
+  {
+    "type": "p",
+    "text": "On 5 December I ran an open fan-out for my positioning. GPT 6 Astra, Claude Fable 5.2 and Gemini 4 Neon were each told to take a different angle, with Gemini 4 Neon as lead."
+  },
+  {
+    "type": "p",
+    "text": "I told the lead not to converge, so I could assemble my own direction from the spread."
+  },
+  {
+    "type": "p",
+    "text": "An earlier round showed why independent review matters. A Claude lead wrote three variants, and Gemini 4 Neon and Codex reviewed them."
+  },
+  {
+    "type": "p",
+    "text": "Both reviewers rejected the lead's favourite and caught an invented revenue threshold, which got deleted."
+  },
+  {
+    "type": "p",
+    "text": "I used the same pattern for my Resources website redesign. I ran parallel design threads in T3, one on Claude Fable and one on Claude Opus."
+  },
+  {
+    "type": "p",
+    "text": "Then a lead let me pick one element at a time, navigation, hero and so on, from all the variants."
+  },
+  {
+    "type": "p",
+    "text": "In T3 I could see all the threads side by side, each with its own take, and that made it easy to pick what held up."
+  },
+  {
+    "type": "p",
+    "text": "I locked my positioning that weekend. One model rarely gives me the whole picture on its own, and seeing independent takes side by side makes it much easier to pick what holds up."
+  },
+  {
+    "type": "h2",
+    "text": "From my messy desk"
+  },
+  {
+    "type": "image",
+    "file": "49-5.png",
+    "caption": "My desk from above, also from the Osmo Nano."
+  },
+  {
+    "type": "h3",
+    "text": "A small camera to lower the bar"
+  },
+  {
+    "type": "p",
+    "text": "I bought an Osmo Nano because now is the time for me to start making content, and I wanted a camera that lowers the bar to film."
+  },
+  {
+    "type": "p",
+    "text": "On Sunday I took a quiet, content-free day and played around with it instead of thinking about work. It went fine. I filmed a bit and tried some fun recording options to get a better feeling for the camera."
+  },
+  {
+    "type": "p",
+    "text": "I have watched a few settings videos in order to make the best plug and play setup with it. This camera is really cool, small and incredibly versatile. Magnets are genius."
+  },
+  {
+    "type": "image",
+    "file": "49-6.png",
+    "caption": "The Nano, magnet mounted on my skylight."
+  },
+  {
+    "type": "p",
+    "text": "The funny part is that using it immediately made me want to configure a lot. That bare minimum tension showed up again right away."
+  },
+  {
+    "type": "h3",
+    "text": "Grokbot is amazing"
+  },
+  {
+    "type": "p",
+    "text": "I also turned Rakazo off on my Z13 home server, after writing last week that I moved my bots there to try and test it out."
+  },
+  {
+    "type": "p",
+    "text": "It is a great product, but I do not want to sit and configure that much. I still ended up doing lots of configuration before I gave up on it."
+  },
+  {
+    "type": "p",
+    "text": "I also cannot see paying for software with the model access bundled in being better value than Grok Bot, where the software is just as good."
+  },
+  {
+    "type": "p",
+    "text": "What I miss is picking Gemini Neon as my assistant model. Sometimes I can feel the Grok model while I work."
+  },
+  {
+    "type": "p",
+    "text": "And to be plain about it, next to Gemini Neon or Opus 5.5 the Grok model is not in the same league."
+  },
+  {
+    "type": "p",
+    "text": "That is exactly why the bring-your-own-model direction in Notion caught my eye this weekend."
+  },
+  {
+    "type": "h2",
+    "text": "Review past week"
+  },
+  {
+    "type": "p",
+    "text": "Here are the raw numbers for week 49 on X (@gustavonline), LinkedIn and this newsletter, from 30 November to 6 December."
+  },
+  {
+    "type": "li",
+    "text": "Views: 6,658 across 61 posts and replies (17 own posts, 10 quote posts, 34 replies)"
+  },
+  {
+    "type": "li",
+    "text": "Replies share: 85% of views came from replies"
+  },
+  {
+    "type": "li",
+    "text": "Top reply: Saturday reply to @questmoosa at 2,777 views"
+  },
+  {
+    "type": "li",
+    "text": "Followers: 63 to 70"
+  },
+  {
+    "type": "li",
+    "text": "LinkedIn: 1,586 impressions, 699 people reached, 13 reactions and 7 comments. 131 followers."
+  },
+  {
+    "type": "li",
+    "text": "Best LinkedIn post: the old 30-inch Cinema Display, with 637 impressions."
+  },
+  {
+    "type": "li",
+    "text": "Newsletter: last week's issue went to 3 subscribers and 2 opened it. 4 subscribers in total, 1 new this week."
+  },
+  {
+    "type": "image",
+    "file": "49-8.png",
+    "caption": "Week 49 numbers on X."
+  },
+  {
+    "type": "p",
+    "text": "On Saturday I did a session of 26 posts and replies. While I was in it, it did not feel very different from other days."
+  },
+  {
+    "type": "p",
+    "text": "Looking back at the numbers, the takeaway is simple: be more active on the platforms, instead of only posting."
+  },
+  {
+    "type": "p",
+    "text": "To turn that into a routine, I am making LinkedIn a fixed habit inside my daily admin session from 13:00 to 15:00."
+  },
+  {
+    "type": "p",
+    "text": "Half an hour per platform, with 5 to 10 new connections a day on LinkedIn plus replies."
+  },
+  {
+    "type": "h2",
+    "text": "Work with me"
+  },
+  {
+    "type": "p",
+    "text": "A lot of what I write here comes down to the same thing: giving AI the right context, in the place where your real work already lives."
+  },
+  {
+    "type": "p",
+    "text": "That is also what I do with founders and small teams in The Fermentary."
+  },
+  {
+    "type": "p",
+    "text": "It is ongoing 1:1 sessions, with no binding."
+  },
+  {
+    "type": "p",
+    "text": "You bring a piece of work you want to improve. Together we organise the data and context AI needs, put it to work in your environment and review the result together."
+  },
+  {
+    "type": "p",
+    "text": "See how it works here: onlinesourdough.com/fermentary. If there is a piece of work on your desk you want to improve with AI, hit reply and tell me what you would bring.",
+    "links": [
+      [
+        "onlinesourdough.com/fermentary",
+        "https://onlinesourdough.com/fermentary/"
+      ]
+    ]
+  },
+  {
+    "type": "h2",
+    "text": "Links"
+  },
+  {
+    "type": "li",
+    "text": "Do the bare minimum - the Matt D'Avella video that helped me stay on bare minimum.",
+    "links": [
+      [
+        "Do the bare minimum",
+        "https://www.youtube.com/watch?v=B67GXKN-ivA&t=434s"
+      ]
+    ]
+  },
+  {
+    "type": "li",
+    "text": "Matt Bond on X - Early alpha look at Claude and Grok Bot inside Notion.",
+    "links": [
+      [
+        "Matt Bond on X",
+        "https://x.com/MattBond21/status/2129079030511210812"
+      ]
+    ]
+  },
+  {
+    "type": "li",
+    "text": "Agents, rebuilt to do more for less - Notion's 19 October post on bringing your own AI.",
+    "links": [
+      [
+        "Agents, rebuilt to do more for less",
+        "https://www.notion.com/blog/notion-ai-more-for-less"
+      ]
+    ]
+  },
+  {
+    "type": "li",
+    "text": "Claude agents in Notion - Current beta on Business and Enterprise plans.",
+    "links": [
+      [
+        "Claude agents in Notion",
+        "https://www.notion.com/help/use-claude-agents-in-notion"
+      ]
+    ]
+  },
+  {
+    "type": "p",
+    "text": "Hope your week is a good one, even if you have to keep a few things at the bare minimum."
+  },
+  {
+    "type": "p",
+    "text": "/Gustav, Denmark, 15:30"
+  }
+]

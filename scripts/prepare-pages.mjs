@@ -8,29 +8,96 @@ const pages = [
   {
     path: "",
     title: "gustavonline | Gustav Anderson",
-    description: "I help you organize your data and context so AI can do useful work. Projects, notes and experiments by Gustav Anderson.",
-    lastmod: "2026-11-22",
-    body: `<section><h1>Gustav Anderson</h1><p>Founder</p><h2>See what I am building. Take what is useful.</h2><p>I work with data, AI and software and share what I learn along the way.</p><h2>Current work</h2><ul><li><a href="https://onlinesourdough.com/">onlinesourdough</a> — my online menu for building tools and workflows with AI in your business.</li><li><a href="https://arcitai.com/">Arc’IT AI</a> — data and AI solutions built around your team.</li><li><a href="/newsletter/">Newsletter</a> — ideas and lessons from my projects.</li></ul><h2>Find me</h2><ul><li><a href="https://www.youtube.com/@gustavonline">YouTube</a></li><li><a href="https://www.linkedin.com/in/gustavandersonn/">LinkedIn</a></li><li><a href="https://x.com/gustavonline">X</a></li><li><a href="https://github.com/gustavonline">GitHub</a></li></ul></section>`,
+    description:
+      "I help you organize your data and context so AI can do useful work. Projects, notes and experiments by Gustav Anderson.",
+    lastmod: "2026-12-16",
+    body: `<section><h1>Gustav Anderson</h1><p>Founder</p><h2>Journey</h2><p>I help founders and small teams organise their data and give AI the context behind their decisions.</p><h2>Open source projects</h2><p>Apps, tools and systems I’ve built.</p><h2>My business architecture</h2><ul><li><a href="https://onlinesourdough.com/">onlinesourdough</a> — my online menu for building tools and workflows with AI in your business.</li><li><a href="https://arcitai.com/">Arc’IT AI</a> — data and AI solutions built around your team.</li><li><a href="/newsletter/">Newsletter</a> — ideas and lessons from my projects.</li></ul><h2>Find me</h2><ul><li><a href="https://www.youtube.com/@gustavonline">YouTube</a></li><li><a href="https://www.linkedin.com/in/gustavandersonn/">LinkedIn</a></li><li><a href="https://x.com/gustavonline">X</a></li><li><a href="https://github.com/gustavonline">GitHub</a></li></ul></section>`,
   },
   {
     path: "newsletter",
     title: "Newsletter | gustavonline",
-    description: "Notes and ideas from putting data, AI and software to work. By Gustav Anderson.",
-    lastmod: "2026-11-22",
-    body: `<section><h1>Notes from the work</h1><p>A newsletter by Gustav Anderson. Get ideas and lessons from my projects with data, AI and software. Take what fits the work you are doing.</p><p><a href="/">Back to Gustav Anderson’s work</a></p><p>Explore <a href="https://onlinesourdough.com/">onlinesourdough</a> and <a href="https://arcitai.com/">Arc’IT AI</a>.</p></section>`,
+    description:
+      "Notes and ideas from putting data, AI and software to work. By Gustav Anderson.",
+    lastmod: "2026-12-16",
+    body: `<section><h1>My Monday letters</h1><p>A newsletter by Gustav Anderson. Get ideas and lessons from my projects with data, AI and software. Take what fits the work you are doing.</p><p><a href="/">Back to Gustav Anderson’s work</a></p><p>Explore <a href="https://onlinesourdough.com/">onlinesourdough</a> and <a href="https://arcitai.com/">Arc’IT AI</a>.</p></section>`,
   },
   {
     path: "newsletter/thank-you",
     title: "Newsletter signup | gustavonline",
     description: "Your newsletter signup with Gustav Anderson.",
     noindex: true,
-    body: `<section><h1>Notes from the work</h1><p>Your newsletter signup is ready. Return to <a href="/">gustavonline</a> or visit <a href="/newsletter/">the newsletter page</a>.</p></section>`,
+    body: `<section><h1>My Monday letters</h1><p>Your newsletter signup is ready. Return to <a href="/">gustavonline</a> or visit <a href="/newsletter/">the newsletter page</a>.</p></section>`,
   },
 ];
 
+const read = async (path) =>
+  JSON.parse(await readFile(new URL(path, import.meta.url), "utf8"));
+async function letterBody(slug) {
+  if (slug !== "uge-47-brief")
+    return read("../content/letters/" + slug + ".json");
+  const { body } = await read("../content/newsletters/" + slug + ".json");
+  return body.map((block) => {
+    if (block.type === "image")
+      return {
+        type: "image",
+        file: new URL(block.image.external.url).pathname.slice(
+          "/assets/notes/".length,
+        ),
+        caption: block.image.caption.map((t) => t.plain_text).join(""),
+      };
+    const parts = block.paragraph.rich_text;
+    return {
+      type: "p",
+      text: parts.map((t) => t.plain_text).join(""),
+      links: parts.filter((t) => t.href).map((t) => [t.plain_text, t.href]),
+    };
+  });
+}
+
+for (const issue of await read("../src/editorial/index.json")) {
+  if (
+    !/^[a-z0-9-]+$/.test(issue.slug) ||
+    !(Date.parse(issue.date) <= Date.now())
+  )
+    throw Error("Invalid public letter");
+  const blocks = await letterBody(issue.slug);
+  if (!blocks.length) throw Error("Empty letter");
+  const body =
+    "<article><h1>" +
+    escapeHtml(issue.title) +
+    "</h1>" +
+    blocks
+      .map((block) =>
+        block.type === "image"
+          ? '<img src="/assets/notes/' +
+            escapeAttribute(block.file) +
+            '" alt="' +
+            escapeAttribute(block.caption || "") +
+            '"/>'
+          : "<p>" + escapeHtml(block.text) + "</p>",
+      )
+      .join("") +
+    "</article>";
+  pages.push({
+    path: "notes/" + issue.slug,
+    title: issue.title + " · gustavonline",
+    description: issue.excerpt,
+    lastmod: issue.date,
+    body,
+    blocks,
+  });
+}
+
 for (const page of pages) {
   const url = `${origin}/${page.path ? `${page.path}/` : ""}`;
-  const html = withPage(source, page, url);
+  let html = withPage(source, page, url);
+  if (page.blocks)
+    html = insertBeforeHeadEnd(
+      html,
+      "<script>window.letterBody=" +
+        JSON.stringify(page.blocks).replaceAll("<", "\\u003c") +
+        "</script>",
+    );
   if (page.path) {
     const directory = new URL(`${page.path}/`, dist);
     await mkdir(directory, { recursive: true });
@@ -40,11 +107,13 @@ for (const page of pages) {
   }
 }
 
-const sitemapEntries = pages.filter((page) => !page.noindex).map((page) => {
-  const path = page.path ? `${page.path}/` : "";
-  const loc = `${origin}/${path}`;
-  return `  <url><loc>${loc}</loc><lastmod>${page.lastmod}</lastmod></url>`;
-});
+const sitemapEntries = pages
+  .filter((page) => !page.noindex)
+  .map((page) => {
+    const path = page.path ? `${page.path}/` : "";
+    const loc = `${origin}/${path}`;
+    return `  <url><loc>${loc}</loc><lastmod>${page.lastmod}</lastmod></url>`;
+  });
 await writeFile(
   new URL("sitemap.xml", dist),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.join("\n")}\n</urlset>\n`,
@@ -82,26 +151,40 @@ function withPage(html, page, url) {
     "canonical link",
   );
   result = removeMeta(result, "name", "robots");
-  if (page.noindex) result = insertBeforeHeadEnd(result, '<meta name="robots" content="noindex, follow">');
+  if (page.noindex)
+    result = insertBeforeHeadEnd(
+      result,
+      '<meta name="robots" content="noindex, follow">',
+    );
   result = result.replace(/<script id="seo-jsonld"[\s\S]*?<\/script>/, "");
-  return insertBeforeHeadEnd(result, `<script id="seo-jsonld" type="application/ld+json">${jsonLd(url, page)}</script>`);
+  return insertBeforeHeadEnd(
+    result,
+    `<script id="seo-jsonld" type="application/ld+json">${jsonLd(url, page)}</script>`,
+  );
 }
 
 function replaceMeta(html, attribute, name, content) {
   const escaped = escapeRegExp(name);
-  const pattern = new RegExp(`<meta\\b(?=[^>]*\\b${attribute}=["']${escaped}["'])[^>]*>`, "gi");
+  const pattern = new RegExp(
+    `<meta\\b(?=[^>]*\\b${attribute}=["']${escaped}["'])[^>]*>`,
+    "gi",
+  );
   const tag = `<meta ${attribute}="${name}" content="${escapeAttribute(content)}" />`;
   return replaceOrInsert(html, pattern, tag, `meta ${attribute}=${name}`);
 }
 
 function removeMeta(html, attribute, name) {
   const escaped = escapeRegExp(name);
-  const pattern = new RegExp(`<meta\\b(?=[^>]*\\b${attribute}=["']${escaped}["'])[^>]*>\\s*`, "gi");
+  const pattern = new RegExp(
+    `<meta\\b(?=[^>]*\\b${attribute}=["']${escaped}["'])[^>]*>\\s*`,
+    "gi",
+  );
   return html.replace(pattern, () => "");
 }
 
 function replaceRequired(html, pattern, replacement, label) {
-  if (!pattern.test(html)) throw new Error(`Could not find ${label} in the HTML shell.`);
+  if (!pattern.test(html))
+    throw new Error(`Could not find ${label} in the HTML shell.`);
   return html.replace(pattern, () => replacement);
 }
 
@@ -113,12 +196,14 @@ function replaceOrInsert(html, pattern, replacement, label) {
     return replacement;
   });
   if (replaced) return result;
-  if (!/<\/head>/i.test(html)) throw new Error(`Could not find </head> to insert ${label}.`);
+  if (!/<\/head>/i.test(html))
+    throw new Error(`Could not find </head> to insert ${label}.`);
   return insertBeforeHeadEnd(html, replacement);
 }
 
 function insertBeforeHeadEnd(html, value) {
-  if (!/<\/head>/i.test(html)) throw new Error("Could not find </head> in the HTML shell.");
+  if (!/<\/head>/i.test(html))
+    throw new Error("Could not find </head> in the HTML shell.");
   return html.replace(/<\/head>/i, () => `${value}\n</head>`);
 }
 
@@ -145,28 +230,64 @@ function jsonLd(url, page) {
   const arcitId = "https://arcitai.com/#organization";
   const graph = [
     {
-      "@type": "Person", "@id": personId, name: "Gustav Anderson",
-      alternateName: ["gustavonline", "Gustav Online"], url: `${origin}/`,
-      email: "hello@gustavonline.com", jobTitle: "Founder",
-      sameAs: ["https://www.youtube.com/@gustavonline", "https://www.linkedin.com/in/gustavandersonn/", "https://x.com/gustavonline", "https://github.com/gustavonline"],
+      "@type": "Person",
+      "@id": personId,
+      name: "Gustav Anderson",
+      alternateName: ["gustavonline", "Gustav Online"],
+      url: `${origin}/`,
+      email: "hello@gustavonline.com",
+      jobTitle: "Founder",
+      sameAs: [
+        "https://www.youtube.com/@gustavonline",
+        "https://www.linkedin.com/in/gustavandersonn/",
+        "https://x.com/gustavonline",
+        "https://github.com/gustavonline",
+      ],
       worksFor: [{ "@id": onlinesourdoughId }, { "@id": arcitId }],
     },
     {
-      "@type": "Organization", "@id": onlinesourdoughId, name: "onlinesourdough",
-      url: "https://onlinesourdough.com/", founder: { "@id": personId }, sameAs: ["https://github.com/onlinesourdough"],
+      "@type": "Organization",
+      "@id": onlinesourdoughId,
+      name: "onlinesourdough",
+      url: "https://onlinesourdough.com/",
+      founder: { "@id": personId },
+      sameAs: ["https://github.com/onlinesourdough"],
     },
     {
-      "@type": "Organization", "@id": arcitId, name: "Arc’IT AI",
-      url: "https://arcitai.com/", founder: { "@id": personId }, sameAs: ["https://github.com/arcitai"],
+      "@type": "Organization",
+      "@id": arcitId,
+      name: "Arc’IT AI",
+      url: "https://arcitai.com/",
+      founder: { "@id": personId },
+      sameAs: ["https://github.com/arcitai"],
     },
-    { "@type": "WebSite", "@id": `${origin}/#website`, name: "gustavonline", url: `${origin}/`, publisher: { "@id": personId } },
-    { "@type": "WebPage", "@id": `${url}#webpage`, url, name: page.title, description: page.description, isPartOf: { "@id": `${origin}/#website` }, about: { "@id": personId } },
+    {
+      "@type": "WebSite",
+      "@id": `${origin}/#website`,
+      name: "gustavonline",
+      url: `${origin}/`,
+      publisher: { "@id": personId },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name: page.title,
+      description: page.description,
+      isPartOf: { "@id": `${origin}/#website` },
+      about: { "@id": personId },
+    },
   ];
-  return JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c").replaceAll(">", "\\u003e");
+  return JSON.stringify({ "@context": "https://schema.org", "@graph": graph })
+    .replaceAll("<", "\\u003c")
+    .replaceAll(">", "\\u003e");
 }
 
 function escapeHtml(value) {
-  return value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+  return value
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;");
 }
 
 function escapeAttribute(value) {
