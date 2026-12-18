@@ -19,7 +19,7 @@ export const siteData = {
     newsletterDescription:
       "Notes and ideas from putting data, AI and software to work. By Gustav Anderson.",
     ogTitle: "gustavonline | Gustav Anderson",
-    ogImage: "/assets/social-preview.png",
+    ogImage: "/assets/social-preview.png?v=20261218",
   },
   profile: {
     role: "Founder",
