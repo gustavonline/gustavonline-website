@@ -1,4 +1,4 @@
-import { media } from "./media";
+import { useMedia } from "./media";
 import { useState, useRef } from "react";
 import { PixelField } from "../features/landing/components/PixelField";
 import { SocialLinks } from "../features/landing/components/SocialLinks";
@@ -76,6 +76,13 @@ const projects = [
   ],
   [
     "Systems",
+    "The Onlinesourdough Method",
+    "Data and context routines for AI agents, plus a hosted MCP server.",
+    "onlinesourdough/OSM-plugin",
+    "osm",
+  ],
+  [
+    "Systems",
     "Agentic System",
     "Set up tools, access and review for AI agents.",
     "arcitai/agentic-system",
@@ -122,37 +129,37 @@ const history = [
     "2021–24",
     "Organic Universe",
     <>
-      While I was still working in support, Victor and I started{" "}
+      While I was still working in IT, Victor and I started{" "}
       <a {...newTab} href="https://www.instagram.com/officialorganicuniverse/">
         Organic Universe
-      </a>
-      . Our first product was a phone case in five colours. We came up with the
-      idea and designed the brand together. I took care of the technical side. I
-      built our Shopify store in Liquid and connected the apps that handled
-      shipping and kept track of stock. We figured out how to get the cases from
-      our supplier to our customers, and found our first buyers through paid ads
-      on Instagram and Facebook. We even made a deal with MAKEEN Energy so
-      customers could send their old cases back for recycling.
+      </a>{" "}
+      with the idea of making everyday products more responsibly, starting with
+      a phone case in five colours. We designed the brand together, and I took
+      care of the technical side: building our Shopify store in Liquid,
+      connecting shipping and stock apps, and finding our first buyers through
+      paid ads on Instagram and Facebook. We also made a deal with MAKEEN Energy
+      so customers could send their old cases back for recycling.
     </>,
   ],
   [
-    "2019–22",
-    "From customer support to IT",
-    "After high school I took a job answering customer calls. A year later I got to join the IT department. I’d help a colleague with a support ticket, test a new feature or try my hand at writing code for the web. That’s where I first saw how a company made money from the software we worked on.",
+    "2020–22",
+    "From customer support to IT at Deco Group",
+    "Back in 2020 I started in customer support at Deco Group. I kept asking questions about clumsy processes until a great boss gave me a chance to move into the IT team. Working on webshops and internal business systems was where I first saw how a company actually runs on software.",
   ],
 ];
 function Media() {
+  const media = useMedia();
   return (
     <section className="media">
       <h2>Media</h2>
       <div>
-        {media.map(({ id, label, title, action, link }) => (
+        {media.map(({ id, label, title, action, link, language }) => (
           <a key={id} href={link} {...newTab}>
             <span className={id}>
               <BrandIcon name={id} />
               {label}
             </span>
-            <b>{title}</b>
+            <b lang={language}>{title}</b>
             <small>
               {action} <ArrowIcon />
             </small>
@@ -166,10 +173,10 @@ function Media() {
 function BusinessArchitecture() {
   return (
     <section className="stack">
-      <h2>My business architecture</h2>
+      <h2>My Business Operating Model</h2>
       <p>
-        When I change how I work, I want all my agents to know why. Here’s how I
-        connect the tools I use every day.
+        Grounded in TOGAF Business Architecture. When I change how I work, I
+        want every tool and agent to share the same truth.
       </p>
       <Architecture />
       <a
@@ -220,6 +227,13 @@ function Projects() {
                   />
                 ) : icon === "recorder" ? (
                   <span className="recorder" aria-hidden="true" />
+                ) : icon === "osm" ? (
+                  <img
+                    src="/assets/onlinesourdough-mark-large-pixel-v3.svg"
+                    alt=""
+                    width="28"
+                    height="28"
+                  />
                 ) : icon ? (
                   <img
                     src={"/assets/project-marks/" + icon + ".svg"}
@@ -236,13 +250,16 @@ function Projects() {
                   <b>{title}</b>
                   {(icon === "recorder" ||
                     icon === "openpaperdesign" ||
-                    icon === "agentic-systems") && (
+                    icon === "agentic-systems" ||
+                    icon === "osm") && (
                     <sup>
                       {icon === "recorder"
                         ? "Native"
                         : icon === "openpaperdesign"
                           ? "Canvas"
-                          : "Framework"}
+                          : icon === "osm"
+                            ? "MCP"
+                            : "Framework"}
                     </sup>
                   )}
                   <small>{desc}</small>
@@ -322,7 +339,21 @@ function Landing({ theme }) {
         />
         <div>
           <h1>Gustav Anderson</h1>
-          <p>Founder</p>
+          <p className="bio">
+            I build businesses on data and context at{" "}
+            <a {...newTab} href="https://onlinesourdough.com/">
+              onlinesourdough
+            </a>{" "}
+            and share open setups at{" "}
+            <a {...newTab} href="https://starters.onlinesourdough.com/">
+              Starters
+            </a>
+            . For 1:1 work, check out{" "}
+            <a {...newTab} href="https://onlinesourdough.com/fermentary/">
+              The Fermentary
+            </a>
+            .
+          </p>
           <SocialLinks />
         </div>
       </section>
@@ -385,7 +416,7 @@ function Landing({ theme }) {
                 </i>
               </a>
               <div className="upcoming">
-                <img src="/assets/bakery/loom.png" alt="" />
+                <img src="/assets/bakery/levain.png" alt="" />
                 <span>
                   <b>Levain</b>
                   <small>
@@ -393,7 +424,7 @@ function Landing({ theme }) {
                     local AI.
                   </small>
                 </span>
-                <em>In development</em>
+                <em>Under development</em>
               </div>
             </div>
           </li>
@@ -428,24 +459,24 @@ export function App() {
   return (
     <>
       <header className="controls">
-        {(isArchive || isLetter) && (
-          <a
-            className="home-mark"
-            href={home}
-            aria-label="Back to gustavonline"
-          >
-            <img
-              src={
-                theme === "dark"
-                  ? "/assets/gustav-g-dark.svg"
-                  : "/assets/gustav-g.svg"
-              }
-              width="34"
-              height="34"
-              alt=""
-            />
-          </a>
-        )}
+        <a
+          className="home-mark"
+          href={home}
+          aria-label={
+            isArchive || isLetter ? "Back to gustavonline" : "gustavonline home"
+          }
+        >
+          <img
+            src={
+              theme === "dark"
+                ? "/assets/gustav-g-dark.svg"
+                : "/assets/gustav-g.svg"
+            }
+            width="34"
+            height="34"
+            alt=""
+          />
+        </a>
         <CopyEmail address={siteData.email} />
         <button
           className="theme"

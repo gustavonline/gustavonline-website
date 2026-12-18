@@ -1,22 +1,27 @@
-# Gustav Anderson — gustavonline
+# Gustav Anderson | gustavonline
 
-> Personal site of Gustav Anderson, founder working with data, context and AI.
+> Personal site of Gustav Anderson. I build businesses on data and context at onlinesourdough and share open setups at Starters.
 
-Gustav Online is the public home for his writing, projects and experiments.
+gustavonline is the personal home for Gustav Anderson's writing, journey, open-source projects and Business Operating Model.
 
 ## Pages
 
-- [Home](https://gustavonline.com/): Gustav Anderson’s projects and writing.
-- [Newsletter](https://gustavonline.com/newsletter/): Notes and ideas from the work.
+- [Home](https://gustavonline.com/): Gustav Anderson's journey, open-source projects, media and Business Operating Model.
+- [Newsletter](https://gustavonline.com/newsletter/): Monday letters about running a small business, building with data and context, and life away from the desk.
 
-## Projects
+## onlinesourdough
 
-- [onlinesourdough](https://onlinesourdough.com/): Resources, 1:1 work and the method.
-- [Arc’IT AI](https://arcitai.com/): Custom data and AI delivery.
+- [onlinesourdough](https://onlinesourdough.com/): Turn your business's data and context into an online sourdough starter you own.
+- [Starters](https://starters.onlinesourdough.com/): Free guides, open setups and The Onlinesourdough Method.
+- [The Fermentary](https://onlinesourdough.com/fermentary/): 1:1 collaboration to design your data and context architecture and Business Operating Model.
+- [My Business Operating Model](https://starters.onlinesourdough.com/architecture/): Full 3-layer TOGAF Business Architecture view of Gustav's own setup.
+- [OSM Plugin & MCP Server](https://github.com/onlinesourdough/OSM-plugin): Open-source context routines and hosted MCP server at `https://mcp.onlinesourdough.com/mcp`.
 
 ## Profiles
 
 - [YouTube](https://www.youtube.com/@gustavonline)
-- [LinkedIn](https://www.linkedin.com/in/gustavandersonn/)
 - [X](https://x.com/gustavonline)
+- [LinkedIn](https://www.linkedin.com/in/gustavandersonn/)
 - [GitHub](https://github.com/gustavonline)
+
+Full context: [llms-full.txt](https://gustavonline.com/llms-full.txt)

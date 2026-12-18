@@ -2,19 +2,21 @@ import layers from "./layers.json";
 import "./architecture.css";
 
 const descriptions = {
-  collab: "Where I review work and make decisions.",
+  collab:
+    "People, value streams and governance. Where I review work and make decisions.",
   agent:
-    "T3 Code runs my agents. I use Pi to run local models on my ROG Flow Z13.",
-  ctx: "My Business Operating Model in Notion connects decisions to the data behind them.",
+    "Capabilities and execution. T3 Code runs my agents, with Pi for local models on my Z13.",
+  ctx: "Data, business ontology and connected systems. My Business Operating Model in Notion keeps decisions linked to the data behind them.",
 };
+
 export function Architecture() {
   return (
     <ol
       className="architecture-map"
-      aria-label="Gustav’s data and context architecture"
+      aria-label="Gustav’s Business Operating Model"
     >
       {layers.map((layer) => (
-        <li key={layer.id}>
+        <li key={layer.id} data-layer={layer.id}>
           <div>
             <strong>{layer.title}</strong>
             <p>{descriptions[layer.id]}</p>

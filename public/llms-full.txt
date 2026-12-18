@@ -1,0 +1,47 @@
+# Gustav Anderson | gustavonline (Full Context)
+
+> Personal site of Gustav Anderson in Denmark. I build businesses on data and context at onlinesourdough and share open setups at Starters. For 1:1 work, check out The Fermentary.
+
+## Who is Gustav Anderson
+
+Gustav Anderson is an IT architecture student and founder based in Denmark. He builds onlinesourdough, helping founders and small teams turn their business data and context into a Business Operating Model they own.
+
+### Journey
+
+- **Now (onlinesourdough):** Helping founders and small teams build a Business Operating Model they own through [onlinesourdough](https://onlinesourdough.com/), [Starters](https://starters.onlinesourdough.com/), [The Fermentary](https://onlinesourdough.com/fermentary/) (1:1), and **Levain** (under development: a shared workspace for people and agents with access to local AI).
+- **2026 (Bachelor's degree):** Wrapping up a degree in IT architecture, researching which parts of running a business can be handed to an AI agent and which decisions should stay with people.
+- **2024-25 (Arc'IT AI):** Started Arc'IT AI as a consultancy, then pivoted to onlinesourdough to put data and context tools directly into founders' hands.
+- **2023 (MAKEEN Energy):** Worked with business data across the group inside a large IT team.
+- **2022 (gustavonline):** Started gustavonline independently while studying IT architecture.
+- **2021-24 (Organic Universe):** Co-founded Organic Universe with Victor to make everyday products more responsibly, starting with phone cases in five colours and a recycling partnership with MAKEEN Energy.
+- **2020-22 (Deco Group):** Started in customer support at Deco Group and moved into the IT team working on webshops and internal business systems.
+
+## Business Operating Model (TOGAF Business Architecture)
+
+1. **Collaboration Layer:** People, value streams and governance (Notion, Slack, Loom, Zen Browser).
+2. **Agent Layer:** Capabilities and execution (T3 Code, Claude Code, Google Antigravity, Codex, Pi on local Z13).
+3. **Context Layer:** Data, business ontology and connected systems (Notion Business Operating Model connected to Numina, Revolut, Google Drive, GitHub, Obsidian, Gmail, Cloudflare).
+
+Full walkthrough: https://starters.onlinesourdough.com/architecture/
+
+## Open-source projects
+
+- **The Onlinesourdough Method (OSM):** https://github.com/onlinesourdough/OSM-plugin (hosted MCP server: https://mcp.onlinesourdough.com/mcp)
+- **OpenPaperDesign:** https://github.com/gustavonline/openpaperdesign
+- **Pi Desktop:** https://github.com/gustavonline/pi-desktop
+- **OpenRecorder:** https://github.com/gustavonline/openrecorder
+- **Codex Model Bridge:** https://github.com/gustavonline/codex-model-bridge
+- **Omarchy AI Model Dock:** https://github.com/gustavonline/omarchy-ai-model-dock
+- **Local Pi worker:** https://github.com/gustavonline/local-ai-pi-worker
+- **Agentic System:** https://github.com/arcitai/agentic-system
+- **Agentic Power BI:** https://github.com/arcitai/Agentic-PowerBI-System
+- **Elvis Presley Café:** https://gustavonline.github.io/elvispresley.cafe/
+
+## Contact and profiles
+
+- Email: hello@gustavonline.com
+- Newsletter: https://gustavonline.com/newsletter/
+- YouTube: https://www.youtube.com/@gustavonline
+- X: https://x.com/gustavonline
+- LinkedIn: https://www.linkedin.com/in/gustavandersonn/
+- GitHub: https://github.com/gustavonline
