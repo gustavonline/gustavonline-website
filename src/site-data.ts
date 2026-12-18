@@ -15,7 +15,7 @@ export const siteData = {
     homeTitle: "gustavonline | Gustav Anderson",
     newsletterTitle: "Newsletter | gustavonline",
     description:
-      "I help you organize your data and context so AI can do useful work. Projects, notes and experiments by Gustav Anderson.",
+      "I build businesses on data and context at onlinesourdough and share open setups at Starters. Personal site, writing and open-source projects by Gustav Anderson.",
     newsletterDescription:
       "Notes and ideas from putting data, AI and software to work. By Gustav Anderson.",
     ogTitle: "gustavonline | Gustav Anderson",
@@ -89,7 +89,7 @@ export const siteData = {
   links: {
     actions: [
       {
-        description: "My online menu for building tools and workflows with AI in your business.",
+        description: "Turn your data and context into a Business Operating Model you own.",
         label: "onlinesourdough",
         href: familyHref("onlinesourdough"),
       },

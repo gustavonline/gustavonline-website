@@ -9,9 +9,9 @@ const pages = [
     path: "",
     title: "gustavonline | Gustav Anderson",
     description:
-      "I help you organize your data and context so AI can do useful work. Projects, notes and experiments by Gustav Anderson.",
-    lastmod: "2026-12-16",
-    body: `<section><h1>Gustav Anderson</h1><p>Founder</p><h2>Journey</h2><p>I help founders and small teams organise their data and give AI the context behind their decisions.</p><h2>Open source projects</h2><p>Apps, tools and systems I’ve built.</p><h2>My business architecture</h2><ul><li><a href="https://onlinesourdough.com/">onlinesourdough</a> — my online menu for building tools and workflows with AI in your business.</li><li><a href="https://arcitai.com/">Arc’IT AI</a> — data and AI solutions built around your team.</li><li><a href="/newsletter/">Newsletter</a> — ideas and lessons from my projects.</li></ul><h2>Find me</h2><ul><li><a href="https://www.youtube.com/@gustavonline">YouTube</a></li><li><a href="https://www.linkedin.com/in/gustavandersonn/">LinkedIn</a></li><li><a href="https://x.com/gustavonline">X</a></li><li><a href="https://github.com/gustavonline">GitHub</a></li></ul></section>`,
+      "I build businesses on data and context at onlinesourdough and share open setups at Starters. Personal site, writing and open-source projects by Gustav Anderson.",
+    lastmod: "2026-12-18",
+    body: `<section><h1>Gustav Anderson</h1><p>I build businesses on data and context at <a href="https://onlinesourdough.com/">onlinesourdough</a> and share open setups at <a href="https://starters.onlinesourdough.com/">Starters</a>. For 1:1 work, check out <a href="https://onlinesourdough.com/fermentary/">The Fermentary</a>.</p><h2>Journey</h2><p>I help founders and small teams turn their data and context into a Business Operating Model they own.</p><h2>Open source projects</h2><ul><li><a href="https://github.com/onlinesourdough/OSM-plugin">The Onlinesourdough Method (OSM)</a></li><li><a href="https://github.com/gustavonline/openpaperdesign">OpenPaperDesign</a></li><li><a href="https://github.com/gustavonline/openrecorder">OpenRecorder</a></li><li><a href="https://github.com/arcitai/agentic-system">Agentic System</a></li></ul><h2>My Business Operating Model</h2><ul><li><a href="https://onlinesourdough.com/">onlinesourdough</a>: turn your data and context into a sourdough starter you own.</li><li><a href="https://starters.onlinesourdough.com/">Starters</a>: free guides, open setups and The Onlinesourdough Method.</li><li><a href="https://onlinesourdough.com/fermentary/">The Fermentary</a>: 1:1 work on your data and context architecture and Business Operating Model.</li><li><a href="/newsletter/">Newsletter</a>: Monday letters about what I am building.</li></ul><h2>Find me</h2><ul><li><a href="https://www.youtube.com/@gustavonline">YouTube</a></li><li><a href="https://x.com/gustavonline">X</a></li><li><a href="https://www.linkedin.com/in/gustavandersonn/">LinkedIn</a></li><li><a href="https://github.com/gustavonline">GitHub</a></li></ul></section>`,
   },
   {
     path: "newsletter",
@@ -236,14 +236,21 @@ function jsonLd(url, page) {
       alternateName: ["gustavonline", "Gustav Online"],
       url: `${origin}/`,
       email: "hello@gustavonline.com",
-      jobTitle: "Founder",
+      jobTitle: "Founder of onlinesourdough",
+      knowsAbout: [
+        "Business Operating Model",
+        "Data and Context Architecture",
+        "TOGAF Business Architecture",
+        "AI Agents",
+        "The Onlinesourdough Method",
+      ],
       sameAs: [
         "https://www.youtube.com/@gustavonline",
         "https://www.linkedin.com/in/gustavandersonn/",
         "https://x.com/gustavonline",
         "https://github.com/gustavonline",
       ],
-      worksFor: [{ "@id": onlinesourdoughId }, { "@id": arcitId }],
+      worksFor: [{ "@id": onlinesourdoughId }],
     },
     {
       "@type": "Organization",
@@ -251,7 +258,10 @@ function jsonLd(url, page) {
       name: "onlinesourdough",
       url: "https://onlinesourdough.com/",
       founder: { "@id": personId },
-      sameAs: ["https://github.com/onlinesourdough"],
+      sameAs: [
+        "https://github.com/onlinesourdough",
+        "https://starters.onlinesourdough.com/",
+      ],
     },
     {
       "@type": "Organization",

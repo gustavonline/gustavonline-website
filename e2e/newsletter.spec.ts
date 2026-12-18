@@ -22,6 +22,10 @@ test.beforeEach(async ({ page }) => {
       await route.fulfill({ json: { posts: [post] } });
       return;
     }
+    if (url.origin === api && url.pathname === "/media") {
+      await route.fulfill({ json: { posts: [] } });
+      return;
+    }
     if (url.origin === api && url.pathname === "/newsletter") {
       expect(route.request().method()).toBe("POST");
       expect(route.request().postDataJSON()).toEqual({
