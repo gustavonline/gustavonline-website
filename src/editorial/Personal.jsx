@@ -174,7 +174,7 @@ function BusinessArchitecture() {
       <Architecture />
       <a
         className="more"
-        href="https://resources.onlinesourdough.com/architecture/"
+        href="https://starters.onlinesourdough.com/architecture/"
         {...newTab}
       >
         Explore my full setup <ArrowIcon />
@@ -355,8 +355,8 @@ function Landing({ theme }) {
                 </span>
               </div>
               <p>
-                I help founders and small teams organise their data and give AI
-                the context behind their decisions.
+                I help founders and small teams turn their data and context into
+                a Business Operating Model they own.
               </p>
             </a>
             <div className="ways">
@@ -374,11 +374,11 @@ function Landing({ theme }) {
                   <ArrowIcon />
                 </i>
               </a>
-              <a {...newTab} href="https://resources.onlinesourdough.com/">
+              <a {...newTab} href="https://starters.onlinesourdough.com/">
                 <img src="/assets/bakery/notebook.png" alt="" />
                 <span>
-                  <b>Resources</b>
-                  <small>Explore my guides and examples</small>
+                  <b>Starters</b>
+                  <small>Explore my guides and setups</small>
                 </span>
                 <i>
                   <ArrowIcon />
