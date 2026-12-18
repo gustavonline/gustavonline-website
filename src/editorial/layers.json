@@ -2,86 +2,106 @@
   {
     "id": "collab",
     "title": "Collaboration Layer",
+    "sub": "People, value streams & governance",
     "tools": [
       {
         "name": "Notion",
-        "logo": "/assets/resources/logos/notion.svg"
+        "logo": "/assets/resources/logos/notion.svg",
+        "href": "https://www.notion.com/"
       },
       {
         "name": "Slack",
-        "logo": "/assets/resources/logos/slack.svg"
+        "logo": "/assets/resources/logos/slack.svg",
+        "href": "https://slack.com/"
       },
       {
-        "name": "Loom",
-        "logo": "/assets/resources/logos/grok.svg"
+        "name": "Loom (Grok)",
+        "logo": "/assets/resources/logos/grok.svg",
+        "href": "https://grok.com/"
       },
       {
         "name": "Zen Browser",
-        "logo": "/assets/resources/logos/zen.svg"
+        "logo": "/assets/resources/logos/zen.svg",
+        "href": "https://zen-browser.app/"
       }
     ]
   },
   {
     "id": "agent",
     "title": "Agent Layer",
+    "sub": "Capabilities & execution",
     "tools": [
       {
         "name": "T3 Code",
-        "logo": "/assets/resources/logos/t3-code.svg"
+        "logo": "/assets/resources/logos/t3-code.svg",
+        "href": "https://t3.codes/"
       },
       {
         "name": "Claude Code",
-        "logo": "/assets/resources/logos/claude-code.svg"
+        "logo": "/assets/resources/logos/claude-code.svg",
+        "href": "https://claude.com/"
       },
       {
         "name": "Google Antigravity",
-        "logo": "/assets/resources/logos/antigravity.svg"
+        "logo": "/assets/resources/logos/antigravity.svg",
+        "href": "https://antigravity.google/"
       },
       {
         "name": "Codex",
-        "logo": "/assets/resources/logos/codex.svg"
+        "logo": "/assets/resources/logos/codex.svg",
+        "href": "https://openai.com/codex"
       },
       {
-        "name": "Z13",
-        "logo": "/assets/resources/logos/z13-local.svg"
+        "name": "ROG Flow Z13 (Pi)",
+        "logo": "/assets/resources/logos/z13-local.svg",
+        "href": "https://docs.pi.dev/"
       }
     ]
   },
   {
     "id": "ctx",
     "title": "Context Layer",
+    "sub": "Data, ontology & systems",
     "tools": [
       {
         "name": "Notion",
-        "logo": "/assets/resources/logos/notion.svg"
+        "logo": "/assets/resources/logos/notion.svg",
+        "href": "https://www.notion.com/"
       },
       {
         "name": "Numina",
-        "logo": "/assets/resources/logos/numina.svg"
+        "logo": "/assets/resources/logos/numina.svg",
+        "href": "https://numina.app/"
       },
       {
         "name": "Revolut",
-        "logo": "/assets/resources/logos/revolut.svg"
+        "logo": "/assets/resources/logos/revolut.svg",
+        "href": "https://www.revolut.com/"
       },
       {
         "name": "Google Drive",
-        "logo": "/assets/resources/logos/drive.svg"
+        "logo": "/assets/resources/logos/drive.svg",
+        "href": "https://drive.google.com/"
       },
       {
         "name": "GitHub",
-        "logo": "/assets/resources/logos/github.svg"
+        "logo": "/assets/resources/logos/github.svg",
+        "href": "https://github.com/gustavonline"
       },
       {
         "name": "Obsidian",
-        "logo": "/assets/resources/logos/obsidian.svg"
+        "logo": "/assets/resources/logos/obsidian.svg",
+        "href": "https://obsidian.md/"
       },
       {
         "name": "Gmail",
-        "logo": "/assets/resources/logos/gmail.svg"
+        "logo": "/assets/resources/logos/gmail.svg",
+        "href": "https://mail.google.com/"
       },
       {
         "name": "Cloudflare",
-        "logo": "/assets/resources/logos/cloudflare.svg"
+        "logo": "/assets/resources/logos/cloudflare.svg",
+        "href": "https://www.cloudflare.com/"
       }
     ]
   }
