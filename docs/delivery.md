@@ -44,7 +44,7 @@ for Gustav Online, Arc'IT AI, and onlinesourdough when those sites integrate
 with it. The currently verified runtime consumer described by this repository
 is Gustav Online; no current Arc'IT AI or onlinesourdough newsletter call is
 claimed here. Arc'IT AI owns Project Inquiries and future Testimonials, while
-the separate `onlinesourdough-resources` project owns Resources.
+the separate `onlinesourdough-starters` project owns Resources.
 
 ### Live rollback migration note
 
