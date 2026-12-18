@@ -11,6 +11,8 @@ import { handleDashboardRequest } from "./dashboard/handler";
 import { corsHeaders, json } from "./http";
 import { handleMedia } from "./media";
 import type { Env } from "./types";
+import { courseConfirmation } from "./course";
+export { CourseEnrollment } from "./course";
 export { NewsletterDrafts } from "./newsletter-drafts";
 export { ContentDashboard } from "./dashboard/object";
 
@@ -21,6 +23,7 @@ export default {
     }
 
     const url = new URL(request.url);
+    if (url.pathname === "/course/confirm") return courseConfirmation(request, env);
 
     if ((request.method === "GET" || request.method === "HEAD") && url.pathname.startsWith("/notes/")) {
       const unavailable = (message: string, status: number) => new Response(request.method === "HEAD" ? null : message, {

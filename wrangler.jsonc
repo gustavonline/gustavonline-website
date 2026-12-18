@@ -12,18 +12,22 @@
   "durable_objects": {
     "bindings": [
       { "name": "NEWSLETTER_DRAFTS", "class_name": "NewsletterDrafts" },
+      { "name": "COURSE_ENROLLMENTS", "class_name": "CourseEnrollment" },
       { "name": "CONTENT_DASHBOARD", "class_name": "ContentDashboard" }
     ]
   },
   "migrations": [
     { "tag": "newsletter-drafts-v1", "new_sqlite_classes": ["NewsletterDrafts"] },
-    { "tag": "content-dashboard-v1", "new_sqlite_classes": ["ContentDashboard"] }
+    { "tag": "content-dashboard-v1", "new_sqlite_classes": ["ContentDashboard"] },
+    { "tag": "course-enrollments-v1", "new_sqlite_classes": ["CourseEnrollment"] }
   ],
   "observability": {
     "enabled": true
   },
   "vars": {
     "ALLOWED_ORIGINS": "https://gustavonline.com,https://www.gustavonline.com,http://gustavonline.com,http://www.gustavonline.com,https://gustavonline.github.io,https://onlinesourdough.com,https://www.onlinesourdough.com,https://starters.onlinesourdough.com,https://resources.onlinesourdough.com,https://arcitai.com,https://www.arcitai.com",
+    "COURSE_MODE": "live",
+    "COURSE_DRAFT_IDS": "27614848,27614877,27614891",
     "NOTION_PAPERS_DATA_SOURCE_ID": "ba101532-8866-4388-9597-1d07465e495b",
     "PUBLIC_SITE_URL": "https://gustavonline.com"
   }
