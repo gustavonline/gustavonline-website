@@ -16,23 +16,36 @@ export function Architecture() {
       aria-label="Gustav’s Business Operating Model"
     >
       {layers.map((layer) => (
-        <li key={layer.id} data-layer={layer.id}>
-          <div>
+        <li key={layer.id} className="arch-row" data-layer={layer.id}>
+          <div className="arch-tag">
             <strong>{layer.title}</strong>
-            <p>{descriptions[layer.id]}</p>
+            <span>{layer.sub}</span>
           </div>
-          <div className="tool-icons">
-            {layer.tools.map(({ name, logo }) => (
-              <img
-                key={name}
-                width="26"
-                height="26"
-                src={logo}
-                alt={name}
-                title={name}
-                loading="lazy"
-              />
-            ))}
+          <div className="arch-body">
+            <div className="arch-card">
+              <p>{descriptions[layer.id]}</p>
+              <div className="tool-icons">
+                {layer.tools.map(({ name, logo, href }) => (
+                  <a
+                    key={name}
+                    className="tool-link"
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={name}
+                    title={name}
+                  >
+                    <img
+                      width="26"
+                      height="26"
+                      src={logo}
+                      alt=""
+                      loading="lazy"
+                    />
+                  </a>
+                ))}
+              </div>
+            </div>
           </div>
         </li>
       ))}
