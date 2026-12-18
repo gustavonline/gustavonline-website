@@ -4,6 +4,7 @@ The frontend remains on GitHub Pages. This Worker owns:
 
 - `POST /newsletter`: validate a signup and create/update its Kit subscriber.
 - `GET /posts`: public metadata; `?format=newsletter` selects the Bookshelf.
+- `GET /media` returns the latest published LinkedIn, X and YouTube posts. The edge caches the public data for 15 minutes. Set the optional `YOUTUBE_CHANNEL_ID` to a UC channel ID to use the YouTube feed when no published YouTube row is available.
 - `GET /notes/:slug`: render a public newsletter edition from Notion.
 - A 15-minute cron: prepare **Kit drafts only** for published editions.
 - `GET` and `POST /dashboard`: private content KPI page and weekly count write. `404` without Cloudflare Access or `DASHBOARD_TOKEN`.

@@ -5,7 +5,7 @@ const descriptions = {
   collab: "Where I review work and make decisions.",
   agent:
     "T3 Code runs my agents. I use Pi to run local models on my ROG Flow Z13.",
-  ctx: "My AI Operating Model in Notion connects decisions to the data behind them.",
+  ctx: "My Business Operating Model in Notion connects decisions to the data behind them.",
 };
 export function Architecture() {
   return (

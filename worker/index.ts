@@ -9,6 +9,7 @@ import { issueResponseHeaders, renderIssue } from "./newsletter-renderer";
 import { upsertKitSubscriber } from "./adapters/kit";
 import { handleDashboardRequest } from "./dashboard/handler";
 import { corsHeaders, json } from "./http";
+import { handleMedia } from "./media";
 import type { Env } from "./types";
 export { NewsletterDrafts } from "./newsletter-drafts";
 export { ContentDashboard } from "./dashboard/object";
@@ -36,6 +37,10 @@ export default {
 
     if (url.pathname === "/newsletter" && request.method === "POST") {
       return handleNewsletterSignup(request, env);
+    }
+
+    if (url.pathname === "/media" && request.method === "GET") {
+      return handleMedia(request, env);
     }
 
     if (url.pathname === "/posts" && request.method === "GET") {
