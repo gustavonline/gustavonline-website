@@ -3,7 +3,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 const dist = new URL("../dist/", import.meta.url);
 const source = await readFile(new URL("index.html", dist), "utf8");
 const origin = "https://gustavonline.com";
-const socialPreview = `${origin}/assets/social-preview.png`;
+const socialPreview = `${origin}/assets/social-preview.png?v=20261218`;
 const pages = [
   {
     path: "",
@@ -19,7 +19,7 @@ const pages = [
     description:
       "Notes and ideas from putting data, AI and software to work. By Gustav Anderson.",
     lastmod: "2026-12-16",
-    body: `<section><h1>My Monday letters</h1><p>A newsletter by Gustav Anderson. Get ideas and lessons from my projects with data, AI and software. Take what fits the work you are doing.</p><p><a href="/">Back to Gustav Anderson’s work</a></p><p>Explore <a href="https://onlinesourdough.com/">onlinesourdough</a> and <a href="https://arcitai.com/">Arc’IT AI</a>.</p></section>`,
+    body: `<section><h1>My Monday letters</h1><p>A newsletter by Gustav Anderson. Get ideas and lessons from my projects with data, AI and software. Take what fits the work you are doing.</p><p><a href="/">Back to Gustav Anderson’s work</a></p><p>Explore <a href="https://onlinesourdough.com/">onlinesourdough</a> and <a href="https://starters.onlinesourdough.com/">Starters</a>.</p></section>`,
   },
   {
     path: "newsletter/thank-you",
