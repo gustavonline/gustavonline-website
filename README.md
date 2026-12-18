@@ -99,7 +99,7 @@ newsletter/editorial boundary for Gustav Online, Arc'IT AI, and onlinesourdough
 when those sites integrate with it. The currently verified runtime consumer
 described by this repository is Gustav Online; it does not claim that Arc'IT AI
 or onlinesourdough currently calls the newsletter endpoint. Arc'IT AI owns
-Project Inquiries and future Testimonials, while onlinesourdough-resources owns
+Project Inquiries and future Testimonials, while onlinesourdough-starters owns
 Resources. See [docs/cloudflare-backend.md](docs/cloudflare-backend.md) and
 [worker/README.md](worker/README.md).
 

@@ -18,7 +18,7 @@ this repository does not claim that Arc'IT AI or onlinesourdough currently calls
 the newsletter endpoint.
 
 Arc'IT AI owns Project Inquiries and future Testimonials. The separate
-`onlinesourdough-resources` project owns Resources.
+`onlinesourdough-starters` project owns Resources.
 
 The intended content flow is:
 
