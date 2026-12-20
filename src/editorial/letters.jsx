@@ -55,8 +55,8 @@ export function Signup({ onArchive = false }) {
     <section className="signup" aria-label="Newsletter signup">
       {!onArchive && (
         <p>
-          Every Monday I write about what I’m building. Some weeks I send an
-          extra note.
+          Every Monday I share real notes from running my business, working with
+          clients and life away from my desk.
         </p>
       )}
       <form onSubmit={submit} aria-busy={state === "busy"}>
@@ -105,7 +105,7 @@ export function Signup({ onArchive = false }) {
                 </a>
               </>
             )}
-            <span>Unsubscribe anytime</span>
+            <span>Personally written by Gustav and Loom. Unsubscribe anytime.</span>
           </>
         )}
       </div>

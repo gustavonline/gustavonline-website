@@ -1,12 +1,12 @@
-/* Three-layer Business Operating Model (Stone / Blue / Warm Crust Amber,
-   matching onlinesourdough.com/fermentary/ and starters.onlinesourdough.com/). */
+/* Three-layer Business Operating Model (Stone / Blue / Sage Green,
+   aligned with onlinesourdough.com/fermentary/ and starters.onlinesourdough.com/). */
 .architecture-map {
-  --lay-collab: rgba(232, 229, 224, 0.58);
-  --lay-collab-b: rgba(130, 124, 116, 0.24);
-  --lay-agent: rgba(222, 237, 252, 0.58);
-  --lay-agent-b: rgba(122, 168, 214, 0.3);
-  --lay-ctx: rgba(242, 224, 200, 0.64);
-  --lay-ctx-b: rgba(176, 114, 58, 0.32);
+  --lay-collab: rgba(232, 234, 232, 0.7);
+  --lay-collab-b: rgba(116, 120, 116, 0.24);
+  --lay-agent: rgba(216, 232, 248, 0.54);
+  --lay-agent-b: rgba(102, 152, 202, 0.3);
+  --lay-ctx: rgba(226, 208, 184, 0.56);
+  --lay-ctx-b: rgba(150, 108, 66, 0.32);
   --arch-card: rgba(255, 255, 255, 0.78);
   --arch-card-b: rgba(31, 31, 31, 0.08);
   --arch-hi: rgba(255, 255, 255, 0.76);
@@ -20,12 +20,12 @@
   container-type: inline-size;
 }
 :root[data-theme="dark"] .architecture-map {
-  --lay-collab: rgba(196, 188, 178, 0.08);
-  --lay-collab-b: rgba(255, 242, 223, 0.14);
-  --lay-agent: rgba(104, 168, 224, 0.1);
-  --lay-agent-b: rgba(130, 188, 240, 0.24);
-  --lay-ctx: rgba(213, 138, 72, 0.11);
-  --lay-ctx-b: rgba(224, 154, 92, 0.26);
+  --lay-collab: rgba(210, 214, 218, 0.08);
+  --lay-collab-b: rgba(210, 214, 218, 0.22);
+  --lay-agent: rgba(104, 168, 224, 0.12);
+  --lay-agent-b: rgba(130, 188, 240, 0.28);
+  --lay-ctx: rgba(213, 154, 92, 0.14);
+  --lay-ctx-b: rgba(224, 170, 112, 0.32);
   --arch-card: rgba(42, 42, 38, 0.78);
   --arch-card-b: rgba(255, 242, 223, 0.1);
   --arch-hi: rgba(255, 255, 255, 0.08);

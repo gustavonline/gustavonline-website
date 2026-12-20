@@ -175,8 +175,9 @@ function BusinessArchitecture() {
     <section className="stack">
       <h2>My Business Operating Model</h2>
       <p>
-        Grounded in TOGAF Business Architecture. When I change how I work, I
-        want every tool and agent to share the same truth.
+        Grounded in one shared sourdough starter of data and context. When I
+        change how I work, every piece of software and AI agent works from the
+        same truth.
       </p>
       <Architecture />
       <a
@@ -340,15 +341,16 @@ function Landing({ theme }) {
         <div>
           <h1>Gustav Anderson</h1>
           <p className="bio">
-            I build businesses on data and context at{" "}
+            I help small online businesses own their data and context so tech
+            and AI work for them at{" "}
             <a {...newTab} href="https://onlinesourdough.com/">
               onlinesourdough
-            </a>{" "}
-            and share open setups at{" "}
+            </a>
+            , share open setups at{" "}
             <a {...newTab} href="https://starters.onlinesourdough.com/">
               Starters
             </a>
-            . For 1:1 work, check out{" "}
+            , and work 1:1 in{" "}
             <a {...newTab} href="https://onlinesourdough.com/fermentary/">
               The Fermentary
             </a>
@@ -386,8 +388,8 @@ function Landing({ theme }) {
                 </span>
               </div>
               <p>
-                I help founders and small teams turn their data and context into
-                a Business Operating Model they own.
+                I help small online businesses own their data and context so
+                tech and AI work for them, not the other way around.
               </p>
             </a>
             <div className="ways">
