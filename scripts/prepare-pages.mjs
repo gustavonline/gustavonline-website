@@ -3,14 +3,14 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 const dist = new URL("../dist/", import.meta.url);
 const source = await readFile(new URL("index.html", dist), "utf8");
 const origin = "https://gustavonline.com";
-const socialPreview = `${origin}/assets/social-preview.png?v=20261218`;
+const socialPreview = `${origin}/assets/social-preview.png?v=20261222`;
 const pages = [
   {
     path: "",
-    title: "gustavonline | Gustav Anderson",
+    title: "Gustav Anderson | gustavonline",
     description:
-      "I build businesses on data and context at onlinesourdough and share open setups at Starters. Personal site, writing and open-source projects by Gustav Anderson.",
-    lastmod: "2026-12-18",
+      "online sourdough dad. My girlfriend bakes sourdough, I stole her method to help businesses own their data and context. Personal desk, writing and open-source projects from Denmark.",
+    lastmod: "2026-12-22",
     body: `<section><h1>Gustav Anderson</h1><p>I build businesses on data and context at <a href="https://onlinesourdough.com/">onlinesourdough</a> and share open setups at <a href="https://starters.onlinesourdough.com/">Starters</a>. For 1:1 work, check out <a href="https://onlinesourdough.com/fermentary/">The Fermentary</a>.</p><h2>Journey</h2><p>I help founders and small teams turn their data and context into a Business Operating Model they own.</p><h2>Open source projects</h2><ul><li><a href="https://github.com/onlinesourdough/OSM-plugin">The Onlinesourdough Method (OSM)</a></li><li><a href="https://github.com/gustavonline/openpaperdesign">OpenPaperDesign</a></li><li><a href="https://github.com/gustavonline/openrecorder">OpenRecorder</a></li><li><a href="https://github.com/arcitai/agentic-system">Agentic System</a></li></ul><h2>My Business Operating Model</h2><ul><li><a href="https://onlinesourdough.com/">onlinesourdough</a>: turn your data and context into a sourdough starter you own.</li><li><a href="https://starters.onlinesourdough.com/">Starters</a>: free guides, open setups and The Onlinesourdough Method.</li><li><a href="https://onlinesourdough.com/fermentary/">The Fermentary</a>: 1:1 work on your data and context architecture and Business Operating Model.</li><li><a href="/newsletter/">Newsletter</a>: Monday letters about what I am building.</li></ul><h2>Find me</h2><ul><li><a href="https://www.youtube.com/@gustavonline">YouTube</a></li><li><a href="https://x.com/gustavonline">X</a></li><li><a href="https://www.linkedin.com/in/gustavandersonn/">LinkedIn</a></li><li><a href="https://github.com/gustavonline">GitHub</a></li></ul></section>`,
   },
   {

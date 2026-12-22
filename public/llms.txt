@@ -1,20 +1,21 @@
 # Gustav Anderson | gustavonline
 
-> Personal site of Gustav Anderson. I build businesses on data and context at onlinesourdough and share open setups at Starters.
+> online sourdough dad. My girlfriend bakes sourdough, I stole her method to help businesses own their data and context. Personal desk, writing and open-source projects from Denmark.
 
-gustavonline is the personal home for Gustav Anderson's writing, journey, open-source projects and Business Operating Model.
+gustavonline is the personal home of Gustav Anderson in Denmark: Monday letters, open-source projects, journey and Business Operating Model.
 
 ## Pages
 
-- [Home](https://gustavonline.com/): Gustav Anderson's journey, open-source projects, media and Business Operating Model.
-- [Newsletter](https://gustavonline.com/newsletter/): Monday letters about running a small business, building with data and context, and life away from the desk.
+- [Home](https://gustavonline.com/): Gustav Anderson's personal desk, open-source projects, journey and Business Operating Model.
+- [Newsletter](https://gustavonline.com/newsletter/): Short Monday letters about running a lean business, building with data and context, and life away from the desk.
 
 ## onlinesourdough
 
 - [onlinesourdough](https://onlinesourdough.com/): Turn your business's data and context into an online sourdough starter you own.
-- [Starters](https://starters.onlinesourdough.com/): Free guides, open setups and The Onlinesourdough Method.
-- [The Fermentary](https://onlinesourdough.com/fermentary/): 1:1 collaboration to design your data and context architecture and Business Operating Model.
-- [My Business Operating Model](https://starters.onlinesourdough.com/architecture/): Full 3-layer TOGAF Business Architecture view of Gustav's own setup.
+- [Founder stories](https://onlinesourdough.com/stories/): Real stories from Gustav's own desk and businesses he works with in Denmark.
+- [Starters](https://starters.onlinesourdough.com/): Free guides, open setups, 3-day starter course and The Onlinesourdough Method.
+- [The Fermentary](https://onlinesourdough.com/fermentary/): 1:1 collaboration to build your data and context setup and Business Operating Model.
+- [My Business Operating Model](https://starters.onlinesourdough.com/architecture/): Full 3-layer view of how Gustav runs his own business on onlinesourdough.
 - [OSM Plugin & MCP Server](https://github.com/onlinesourdough/OSM-plugin): Open-source context routines and hosted MCP server at `https://mcp.onlinesourdough.com/mcp`.
 
 ## Profiles

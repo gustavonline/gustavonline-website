@@ -12,14 +12,14 @@ export const siteData = {
   email: "hello@gustavonline.com",
   themeStorageKey: "gustavonline-theme",
   seo: {
-    homeTitle: "gustavonline | Gustav Anderson",
+    homeTitle: "Gustav Anderson | gustavonline",
     newsletterTitle: "Newsletter | gustavonline",
     description:
-      "I build businesses on data and context at onlinesourdough and share open setups at Starters. Personal site, writing and open-source projects by Gustav Anderson.",
+      "online sourdough dad. My girlfriend bakes sourdough, I stole her method to help businesses own their data and context. Personal desk, writing and open-source projects from Denmark.",
     newsletterDescription:
-      "Notes and ideas from putting data, AI and software to work. By Gustav Anderson.",
-    ogTitle: "gustavonline | Gustav Anderson",
-    ogImage: "/assets/social-preview.png?v=20261218",
+      "Short Monday letters from my desk on building lean businesses, owning data and context, and life in Denmark.",
+    ogTitle: "Gustav Anderson | gustavonline",
+    ogImage: "/assets/social-preview.png?v=20261222",
   },
   profile: {
     role: "Founder",

@@ -13,8 +13,8 @@ type OrgBrand = Exclude<MarkBrand, "gustav">;
 /** Palette and sprite index: 0 is Gustav Online's own orange, then the banner order. */
 export const brandOrder = ["gustav", "onlinesourdough", "arcitai"] as const satisfies readonly MarkBrand[];
 export const markBrands: readonly MarkBrand[] = brandOrder;
-/** Reveal zones left to right, matching the Selected work owner order (Arc'IT, onlinesourdough, Gustav). */
-export const revealBrands: readonly MarkBrand[] = ["arcitai", "onlinesourdough", "gustav"];
+/** Reveal zones left to right: past (Arc'IT AI), personal brand (Gustav), and next (onlinesourdough). */
+export const revealBrands: readonly MarkBrand[] = ["arcitai", "gustav", "onlinesourdough"];
 /** The hero brand for each project owner in the profile projection. */
 export const ownerBrands = { arcitai: "arcitai", onlinesourdough: "onlinesourdough", gustavonline: "gustav" } as const;
 

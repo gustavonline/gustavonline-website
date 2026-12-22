@@ -68,7 +68,7 @@ function revealSlots(vertical: boolean, cols: number, rows: number): Slot[] {
     const usable = rows * 0.84; // Stay above the bottom fade.
     return [0.22, 0.5, 0.78].map((share, index) => place(cols * [0.36, 0.64, 0.42][index], usable * share));
   }
-  return [0.25, 0.5, 0.75].map((share, index) => place(cols * share, rows / 2 + [-1, 1, 0][index]));
+  return [0.14, 0.5, 0.86].map((share, index) => place(cols * share, rows / 2 + [0, 0, 0][index]));
 }
 
 const formatDay = (date: string) =>
@@ -81,6 +81,7 @@ export function PixelField({
   contributions = null,
   highlight = null,
   dimmed = false,
+  onZoneChange,
 }: {
   theme: Theme;
   placement: Placement;
@@ -88,9 +89,12 @@ export function PixelField({
   contributions?: Contributions | null;
   highlight?: MarkBrand | null;
   dimmed?: boolean;
+  onZoneChange?: (brand: MarkBrand | null) => void;
 }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const engineRef = useRef<{ retarget: () => void } | null>(null);
+  const onZoneChangeRef = useRef(onZoneChange);
+  onZoneChangeRef.current = onZoneChange;
   // Survives theme/data re-initialisation so the field never replays from scratch.
   const memoryRef = useRef({
     time: 0,
@@ -348,6 +352,9 @@ export function PixelField({
 
       if (motion === "reveal") {
         const active = activeZone();
+        if (active !== shownZone) {
+          onZoneChangeRef.current?.(active >= 0 ? revealBrands[active] : null);
+        }
         shownZone = active;
         memory.zones = memory.zones.map((amount, zone) => {
           const goal = zone === active ? 1 : 0;

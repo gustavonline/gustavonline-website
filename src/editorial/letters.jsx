@@ -72,40 +72,46 @@ export function Signup({ onArchive = false }) {
           {state === "busy" ? "Subscribing…" : "Subscribe"}
         </button>
       </form>
-      <div role="status">
+      <div className="signup-meta" role="status">
         {state === "done" ? (
-          <>
+          <span className="signup-links">
             You are on the list.{" "}
             {!onArchive && (
               <a href={archive} {...newTab}>
                 Browse the archive
               </a>
             )}
-          </>
+          </span>
         ) : state === "error" ? (
-          "Signup could not be completed. Please try again."
+          <span className="signup-links">
+            Signup could not be completed. Please try again.
+          </span>
         ) : (
           <>
-            {onArchive ? (
-              <span>Occasionally I send an extra note.</span>
-            ) : (
-              <>
-                <a href={firstLetter} {...newTab}>
-                  First letter ·{" "}
-                  <time dateTime={first.date}>
-                    {dateLabel(first.date, {
-                      day: "numeric",
-                      month: "short",
-                      year: "numeric",
-                    })}
-                  </time>
-                </a>
-                <a href={archive} {...newTab}>
-                  Archive
-                </a>
-              </>
-            )}
-            <span>Personally written by Gustav and Loom. Unsubscribe anytime.</span>
+            <span className="signup-links">
+              {onArchive ? (
+                <span>Occasionally I send an extra note.</span>
+              ) : (
+                <>
+                  <a href={firstLetter} {...newTab}>
+                    First letter ·{" "}
+                    <time dateTime={first.date}>
+                      {dateLabel(first.date, {
+                        day: "numeric",
+                        month: "short",
+                        year: "numeric",
+                      })}
+                    </time>
+                  </a>
+                  <a href={archive} {...newTab}>
+                    Archive
+                  </a>
+                </>
+              )}
+            </span>
+            <span className="signup-note">
+              Personally written by Gustav and Loom. Unsubscribe anytime.
+            </span>
           </>
         )}
       </div>

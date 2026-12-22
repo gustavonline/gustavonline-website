@@ -2,9 +2,9 @@
 
 ## Cross-site polish · 20 December 2026
 
-- **Newsletter signup pill:** Uses the shared frosted 44px liquid-glass capsule (`padding: 3px`, `1px solid var(--line)`, specular inset highlight) with a nested **smoked-stone Liquid Glass** `Subscribe` button adapted to gustavonline's neutral cool-stone palette (`linear-gradient(180deg, rgba(214,218,210,.88), rgba(194,199,189,.82))` light / `linear-gradient(180deg, rgba(243,240,234,.26), rgba(243,240,234,.16))` dark), matching the liquid-glass hierarchy in `onlinesourdough-website/DESIGN.md`. Consent reads: *Personally written by Gustav and Loom. Unsubscribe anytime.*
+- **Newsletter signup pill:** Uses the shared frosted 44px liquid-glass capsule (`padding: 3px`, `1px solid var(--line)`, specular inset highlight) with a nested **neutral frosted-glass** `Subscribe` button (`linear-gradient(180deg, rgba(244,244,243,.94), rgba(227,228,226,.88))` light / `linear-gradient(180deg, rgba(243,240,234,.26), rgba(243,240,234,.16))` dark) and Gustav's warm orange `#ee7f3c` / `#d4621f` focus and hover accent. Consent reads: *Personally written by Gustav and Loom. Unsubscribe anytime.*
 - **Current status indicator (`.timeline > .now`):** Uses a calm pulsing green live dot (`#3b9a5b` light / `#5ec27a` dark, respecting `prefers-reduced-motion`).
-- **Architecture layers (`architecture.css`):** Uses the shared light & dark three-temperature palette aligned with `onlinesourdough.com` and `starters.onlinesourdough.com`: Cool Pewter Grey (`--lay-collab`), Soft Slate Blue (`--lay-agent`), and Warm Oat-Amber (`--lay-ctx`).
+- **Architecture layers (`architecture.css`):** Uses gustavonline's own light & dark three-temperature palette: Cool Neutral Stone (`--lay-collab`), Muted Olive-Sage (`--lay-agent`), and Warm Signature Orange (`--lay-ctx`).
 
 ## Content dashboard · 25 November 2026
 
