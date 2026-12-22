@@ -238,20 +238,30 @@ function Cover({ edition, index, total }) {
         <Landscape seed={seed} />
       ) : cover === "notebook" ? (
         <svg viewBox="0 0 96 68" shapeRendering="crispEdges">
-          <path fill="#352925" d="M7 11h81v48H7z" />
-          <path fill="#f3d9b2" d="M9 8h76v48H9z" />
-          <path fill="#ffefce" d="M10 6h37v48H10zM50 6h34v48H50z" />
+          <path fill="#163c37" d="M40 58h4v6h8v-6h4v8H40z" />
+          <path fill="#4c9076" d="M42 62h12v3H42z" />
+          <path fill="#442727" d="M7 9h81v50H7z" />
+          <path fill="#602927" d="M8 10h79v48H8z" />
+          <path fill="#913f35" d="M9 11h77v45H9z" />
+          <path fill="#b55a42" d="M9 11h77v2H9zM9 11h2v45H9z" />
+          <path fill="#f0d7b4" d="M12 10h72v44H12z" />
+          <path fill="#ffefd6" d="M13 8h33v44H13zM49 8h34v44H49z" />
+          <path fill="#dfb98b" d="M46 8h3v44h-3z" />
           <path
-            stroke="#b89971"
+            stroke="#987968"
             strokeWidth="2"
-            d="M15 15h24m-24 7h27m-27 7h18m-18 7h21m-21 7h13"
+            d="M17 15h8m4 0h8M28 13v34M17 20h4v4h-4zm7 2h4M17 36h4v4h-4zm7 2h4M32 21h3v3h-3zm6 1h4M32 29h3v3h-3zm6 1h4M54 15h22M54 21h18"
           />
-          <path
-            stroke="#ad592e"
-            strokeWidth="4"
-            d="M54 19h23M54 29h23M54 39h23"
-          />
-          <path fill="var(--detail)" d="M45 6h4v56l-2-2-2 2z" />
+          <path stroke="#ee7f3c" strokeWidth="3" d="M17 29l3 3 6-6" fill="none" />
+          <path fill="#dfb98b" d="M57 32l24 14-2 3-24-14z" />
+          <g transform="translate(56 30) rotate(32)">
+            <path fill="#141925" d="M0 2h29v5H0z" />
+            <path fill="#e0ecf4" d="M0 3h4v2H0z" />
+            <path fill="#797981" d="M7 2h1v5H7zm5 0h1v5h-1zm10 0h1v5h-1z" />
+            <path fill="#b7c8d3" d="M15 1h3v7h-3z" />
+            <path fill="#ffffff" d="M16 2h1v3h-1z" />
+            <path fill="#b7c8d3" d="M19 0h8v2h-8zM27 2h2v5h-2z" />
+          </g>
         </svg>
       ) : cover === "camera" ? (
         <svg viewBox="0 0 96 68" shapeRendering="crispEdges">
