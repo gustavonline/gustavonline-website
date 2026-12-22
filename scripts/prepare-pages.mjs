@@ -9,7 +9,7 @@ const pages = [
     path: "",
     title: "Gustav Anderson | gustavonline",
     description:
-      "online sourdough dad. My girlfriend bakes sourdough, I stole her method to help businesses own their data and context. Personal desk, writing and open-source projects from Denmark.",
+      "online sourdough dad. My girlfriend bakes sourdough, I stole her method to help businesses own their data and context. Desk, letters and open source in Denmark.",
     lastmod: "2026-12-22",
     body: `<section><h1>Gustav Anderson</h1><p>online sourdough dad. My girlfriend bakes sourdough, I stole her method to help businesses own their data and context. Personal desk, Monday letters and open-source projects from Denmark.</p><p>I build businesses on data and context at <a href="https://onlinesourdough.com/">onlinesourdough</a> and share free guides and open setups at <a href="https://starters.onlinesourdough.com/">Starters</a>. For 1:1 work, check out <a href="https://onlinesourdough.com/fermentary/">The Fermentary</a>.</p><h2>Open source projects</h2><ul><li><a href="https://github.com/onlinesourdough/OSM-plugin">The Onlinesourdough Method (OSM)</a></li><li><a href="https://github.com/gustavonline/openpaperdesign">OpenPaperDesign</a></li><li><a href="https://github.com/gustavonline/openrecorder">OpenRecorder</a></li><li><a href="https://github.com/arcitai/agentic-system">Agentic System</a></li></ul><h2>Start with onlinesourdough</h2><ul><li><a href="https://onlinesourdough.com/">onlinesourdough</a>: turn your data and context into a sourdough starter you own.</li><li><a href="https://starters.onlinesourdough.com/">Starters</a>: free guides, open setups and The Onlinesourdough Method.</li><li><a href="https://onlinesourdough.com/fermentary/">The Fermentary</a>: 1:1 work on your data and context architecture and Business Operating Model.</li><li><a href="/newsletter/">Newsletter</a>: Monday letters about what I am building.</li></ul><h2>Find me</h2><ul><li><a href="https://www.youtube.com/@gustavonline">YouTube</a></li><li><a href="https://x.com/gustavonline">X</a></li><li><a href="https://www.linkedin.com/in/gustavandersonn/">LinkedIn</a></li><li><a href="https://github.com/gustavonline">GitHub</a></li></ul></section>`,
   },
@@ -151,11 +151,12 @@ function withPage(html, page, url) {
     "canonical link",
   );
   result = removeMeta(result, "name", "robots");
-  if (page.noindex)
-    result = insertBeforeHeadEnd(
-      result,
-      '<meta name="robots" content="noindex, follow">',
-    );
+  result = insertBeforeHeadEnd(
+    result,
+    page.noindex
+      ? '<meta name="robots" content="noindex, follow" />'
+      : '<meta name="robots" content="index, follow, max-image-preview:large" />',
+  );
   result = result.replace(/<script id="seo-jsonld"[\s\S]*?<\/script>/, "");
   return insertBeforeHeadEnd(
     result,
@@ -285,14 +286,33 @@ function jsonLd(url, page) {
       publisher: { "@id": personId },
     },
     {
-      "@type": "WebPage",
+      "@type": page.path === "" ? "ProfilePage" : "WebPage",
       "@id": `${url}#webpage`,
       url,
       name: page.title,
       description: page.description,
+      inLanguage: "en",
       isPartOf: { "@id": `${origin}/#website` },
       about: { "@id": personId },
+      ...(page.path === "" ? { mainEntity: { "@id": personId } } : {}),
     },
+    ...(page.path.startsWith("notes/")
+      ? [
+          {
+            "@type": "BlogPosting",
+            "@id": `${url}#article`,
+            headline: page.title.replace(/ · gustavonline$/, ""),
+            description: page.description,
+            datePublished: page.lastmod,
+            dateModified: page.lastmod,
+            inLanguage: "en",
+            author: { "@id": personId },
+            publisher: { "@id": personId },
+            mainEntityOfPage: { "@id": `${url}#webpage` },
+            image: socialPreview,
+          },
+        ]
+      : []),
   ];
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph })
     .replaceAll("<", "\\u003c")

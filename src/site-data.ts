@@ -15,7 +15,7 @@ export const siteData = {
     homeTitle: "Gustav Anderson | gustavonline",
     newsletterTitle: "Newsletter | gustavonline",
     description:
-      "online sourdough dad. My girlfriend bakes sourdough, I stole her method to help businesses own their data and context. Personal desk, writing and open-source projects from Denmark.",
+      "online sourdough dad. My girlfriend bakes sourdough, I stole her method to help businesses own their data and context. Desk, letters and open source in Denmark.",
     newsletterDescription:
       "Short Monday letters from my desk on building lean businesses, owning data and context, and life in Denmark.",
     ogTitle: "Gustav Anderson | gustavonline",
